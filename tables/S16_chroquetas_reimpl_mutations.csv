@@ -1,0 +1,4 @@
+accession,gene,protein,position,ref,query,result,drugs
+GCF_000149245.1,Bck1,GCF_000149245.1|CNAG_04755,NA,NA,NA,insertion: not screened (as in ChroQueTas),
+GCF_000149245.1,Ran1,GCF_000149245.1|CNAG_06568,NA,NA,NA,insertion: not screened (as in ChroQueTas),
+GCF_000150115.1,Cyp51,GCF_000150115.1|HCBG_09081,NA,NA,NA,insertion: not screened (as in ChroQueTas),

@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_012052184.1	Bck1	98.829	100	0.0	1793	1790	1793	3	3583	1	1793	1	1790

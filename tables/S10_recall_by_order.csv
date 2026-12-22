@@ -1,0 +1,9 @@
+order,truth_genes,retrieved,recall,ci_low,ci_high
+Chaetothyriales,143,14,0.098,0.059,0.158
+Eurotiales,159,18,0.113,0.073,0.172
+Hypocreales,78,6,0.077,0.036,0.158
+Onygenales,364,38,0.104,0.077,0.14
+Ophiostomatales,150,11,0.073,0.041,0.127
+Saccharomycetales,140,9,0.064,0.034,0.118
+Tremellales,70,9,0.129,0.069,0.227
+ALL,1104,105,0.095,0.079,0.114

@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_012052683.1	Fcy2	100.000	100	0.0	523	523	523	0	1057	1	523	1	523

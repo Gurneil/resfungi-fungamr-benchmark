@@ -1,0 +1,3 @@
+Protein	Fragment	Position_reference	AA_reference	AA_query	Fungicide_resistance
+Cyp51	1	114	A	S	Clotrimazole(3/NA),Fluconazole(2/-3),Isavuconazole(3/NA),Itraconazole(2/NA),Posaconazole(NA/-3),Voriconazole(2/NA)
+Cyp51	1	257	Y	H	Clotrimazole(3/NA),Fluconazole(2/NA),Isavuconazole(3/NA),Itraconazole(2/NA),Posaconazole(2/NA),Voriconazole(2/NA)

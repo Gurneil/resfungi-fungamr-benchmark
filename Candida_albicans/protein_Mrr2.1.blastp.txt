@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_710938.1	Mrr2	100.000	100	0.0	710	710	710	0	1474	1	710	1	710

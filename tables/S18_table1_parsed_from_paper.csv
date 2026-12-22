@@ -1,0 +1,262 @@
+species,drug,gene_id,in_MARDy,annotation
+Cryptococcus neoformans H99,flucytosine,CNAG_00613,False,cytosine deaminase
+Cryptococcus neoformans H99,flucytosine,CNAG_02337,False,uracil phosphoribosyltransferase
+Cryptococcus neoformans H99,flucytosine,CNAG_03322,False,UDP-glucuronate decarboxylase
+Cryptococcus neoformans H99,flucytosine,CNAG_01681,False,cytosine permease
+Cryptococcus neoformans H99,azoles,CNAG_00730,False,ATP-binding cassette transporter
+Cryptococcus neoformans H99,azoles,CNAG_04098,False,"ATP-binding cassette, subfamily G (WHITE), member 2, PDR"
+Cryptococcus neoformans H99,azoles,CNAG_07799,False,ABC transporter
+Cryptococcus neoformans H99,azoles,CNAG_00869,False,ATP-binding cassette transporter
+Cryptococcus neoformans H99,caspofungin,CNAG_06508,False,"1,3-beta-glucan synthase component FKS1"
+Cryptococcus neoformans H99,fluconazole,CNAG_00040,True,"cytochrome P450, family 51 (sterol 14-demethylase)"
+Cryptococcus neoformans H99,fluconazole,CNAG_05153,False,hypothetical protein
+Cryptococcus neoformans H99,fluconazole,CNAG_05222,False,transcriptional regulator Nrg1
+Cryptococcus neoformans H99,fluconazole,CNAG_01242,False,hypothetical protein
+Cryptococcus neoformans H99,fluconazole,CNAG_07680,False,HAP5
+Cryptococcus neoformans H99,fluconazole,CNAG_04263,False,hypothetical protein
+Cryptococcus neoformans H99,fluconazole,CNAG_06283,False,nucleolar protein
+Cryptococcus neoformans H99,itraconazole,CNAG_00040,False,"cytochrome P450, family 51 (sterol 14-demethylase)"
+Cryptococcus neoformans H99,micafungin,CNAG_06508,False,"1,3-beta-glucan synthase component FKS1"
+Cryptococcus neoformans H99,voriconazole,CNAG_00040,False,"cytochrome P450, family 51 (sterol 14-demethylase)"
+Candida albicans SC5314,flucytosine,C5_03390C_A,False,uracil phosphoribosyltransferase
+Candida albicans SC5314,azoles,C3_04070C_A,False,Cdr11p
+Candida albicans SC5314,azoles,C3_04890W_A,False,multidrug resistance protein CDR2
+Candida albicans SC5314,azoles,C1_08070W_A,False,Cdr4p
+Candida albicans SC5314,azoles,C3_05220W_A,False,pleiotropic ABC efflux transporter of multiple drugs CDR1
+Candida albicans SC5314,azoles,C6_03840C_A,False,ATP-binding cassette transporter
+Candida albicans SC5314,caspofungin,C1_05600W_A,True,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,caspofungin,CR_00850C_A,False,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,caspofungin,C1_02420C_A,False,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,fluconazole,C5_00660C_A,True,lanosterol 14-alpha demethylase
+Candida albicans SC5314,fluconazole,C2_06470W_A,True,phospholipid-translocating ATPase
+Candida albicans SC5314,itraconazole,C5_00660C_A,True,lanosterol 14-alpha demethylase
+Candida albicans SC5314,micafungin,C1_05600W_A,False,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,micafungin,CR_00850C_A,False,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,micafungin,C1_02420C_A,False,"1,3-beta-D-glucan-UDP glucosyltransferase"
+Candida albicans SC5314,voriconazole,C5_00660C_A,True,lanosterol 14-alpha demethylase
+Candida auris B8441,flucytosine,B9J08_004076,False,uracil phosphoribosyltransferase activity
+Candida auris B8441,azoles,B9J08_004452,False,hypothetical protein
+Candida auris B8441,azoles,B9J08_000164,False,putative transmembrane xenobiotic transporter
+Candida auris B8441,azoles,B9J08_002451,False,putative efflux transporter
+Candida auris B8441,azoles,B9J08_000479,False,putative ABC transporter family transmembrane transporter
+Candida auris B8441,azoles,B9J08_001125,False,hypothetical protein
+Candida auris B8441,caspofungin,B9J08_001020,False,"putative 1,3-beta-D-glucan synthase"
+Candida auris B8441,caspofungin,B9J08_000964,True,"putative 1,3-beta-D-glucan synthase"
+Candida auris B8441,fluconazole,B9J08_001448,True,putative sterol 14-demethylase activity
+Candida auris B8441,itraconazole,B9J08_001448,False,putative sterol 14-demethylase activity
+Candida auris B8441,micafungin,B9J08_001020,False,"putative 1,3-beta-D-glucan synthase"
+Candida auris B8441,micafungin,B9J08_000964,True,"putative 1,3-beta-D-glucan synthase"
+Candida auris B8441,voriconazole,B9J08_001448,False,putative sterol 14-demethylase activity
+Aspergillus fumigatus AF293,flucytosine,AFUA_5G05460,False,cytosine deaminase-uracil phosphoribosyltransferase fusion protein
+Aspergillus fumigatus AF293,azoles,AFUA_4G01050,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_6G08020,False,ABC transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_1G14330,False,ABC transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_1G17440,False,ABC drug exporter AbcA
+Aspergillus fumigatus AF293,azoles,AFUA_5G09460,False,ABC transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_3G07300,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_2G15130,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_6G04360,False,ABC drug exporter AtrF
+Aspergillus fumigatus AF293,azoles,AFUA_5G02260,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_5G00790,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,azoles,AFUA_3G01400,False,ABC multidrug transporter%2C putative
+Aspergillus fumigatus AF293,caspofungin,AFUA_6G12400,False,"1,3-beta-glucan synthase catalytic subunit FksP"
+Aspergillus fumigatus AF293,caspofungin,AFUA_4G08340,False,heme a biosynthesis protein%2C putative
+Aspergillus fumigatus AF293,fluconazole,AFUA_7G03740,False,14-alpha sterol demethylase Cyp51B
+Aspergillus fumigatus AF293,fluconazole,AFUA_4G06890,False,14-alpha sterol demethylase Cyp51A
+Aspergillus fumigatus AF293,itraconazole,AFUA_6G05300,False,CCAAT-binding factor complex subunit HapE
+Aspergillus fumigatus AF293,itraconazole,AFUA_7G03740,False,14-alpha sterol demethylase Cyp51B
+Aspergillus fumigatus AF293,itraconazole,AFUA_2G01260,False,HLH transcription factor%2C putative
+Aspergillus fumigatus AF293,itraconazole,AFUA_4G08340,False,heme a biosynthesis protein%2C putative
+Aspergillus fumigatus AF293,itraconazole,AFUA_4G06890,False,14-alpha sterol demethylase Cyp51A
+Aspergillus fumigatus AF293,micafungin,AFUA_6G12400,False,"1,3-beta-glucan synthase catalytic subunit FksP"
+Aspergillus fumigatus AF293,voriconazole,AFUA_7G03740,False,14-alpha sterol demethylase Cyp51B
+Aspergillus fumigatus AF293,voriconazole,AFUA_4G06890,False,14-alpha sterol demethylase Cyp51A
+Aspergillus terreus NIH264,flucytosine,ATEG_09482,False,uracil phosphoribosyltransferase
+Aspergillus terreus NIH264,azoles,ATEG_10369,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_09933,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_09091,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_08878,False,ABC transporter CDR4
+Aspergillus terreus NIH264,azoles,ATEG_07864,False,ABC transporter CDR4
+Aspergillus terreus NIH264,azoles,ATEG_07017,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_07138,False,ABC transporter CDR4
+Aspergillus terreus NIH264,azoles,ATEG_07321,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_06319,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_06504,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_05640,False,ABC transporter CDR4
+Aspergillus terreus NIH264,azoles,ATEG_05854,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_03243,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_01482,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_00063,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_00304,False,hypothetical protein
+Aspergillus terreus NIH264,azoles,ATEG_00635,False,multidrug resistance protein CDR1
+Aspergillus terreus NIH264,caspofungin,ATEG_05362,False,conserved hypothetical protein
+Aspergillus terreus NIH264,caspofungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
+Aspergillus terreus NIH264,fluconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH264,fluconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH264,fluconazole,ATEG_02850,False,cytochrome P450 51
+Aspergillus terreus NIH264,itraconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH264,itraconazole,ATEG_08156,False,conserved hypothetical protein
+Aspergillus terreus NIH264,itraconazole,ATEG_05632,False,nuclear transcription factor Y subunit C-2
+Aspergillus terreus NIH264,itraconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH264,itraconazole,ATEG_02850,False,cytochrome P450 51
+Aspergillus terreus NIH264,micafungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
+Aspergillus terreus NIH264,voriconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH264,voriconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH264,voriconazole,ATEG_02850,False,cytochrome P450 51
+Sporothrix brasiliensis 5110,flucytosine,SPBR_07698,False,uracil phosphoribosyltransferase
+Sporothrix brasiliensis 5110,azoles,SPBR_06357,False,ABC drug exporter AtrF
+Sporothrix brasiliensis 5110,azoles,SPBR_02187,False,ABC transporter CDR4
+Sporothrix brasiliensis 5110,azoles,SPBR_04049,False,ATP-binding protein cassette transporter
+Sporothrix brasiliensis 5110,azoles,SPBR_05490,False,ABC multidrug transporter
+Sporothrix brasiliensis 5110,azoles,SPBR_05469,False,hypothetical protein
+Sporothrix brasiliensis 5110,caspofungin,SPBR_04029,False,1%2C3-beta-glucan synthase
+Sporothrix brasiliensis 5110,fluconazole,SPBR_08369,False,cytochrome P450%2C family 51
+Sporothrix brasiliensis 5110,itraconazole,SPBR_08369,False,cytochrome P450%2C family 51
+Sporothrix brasiliensis 5110,micafungin,SPBR_04029,False,1%2C3-beta-glucan synthase
+Sporothrix brasiliensis 5110,voriconazole,SPBR_08369,False,cytochrome P450%2C family 51
+Sporothrix schenckii ATCC58251,flucytosine,HMPREF1624_00629,False,uracil phosphoribosyltransferase
+Sporothrix schenckii ATCC58251,azoles,HMPREF1624_07625,False,hypothetical protein
+Sporothrix schenckii ATCC58251,azoles,HMPREF1624_04293,False,hypothetical protein
+Sporothrix schenckii ATCC58251,azoles,HMPREF1624_04362,False,hypothetical protein
+Sporothrix schenckii ATCC58251,azoles,HMPREF1624_02339,False,hypothetical protein
+Sporothrix schenckii ATCC58251,caspofungin,HMPREF1624_08332,False,"1,3-beta-glucan synthase component FKS1"
+Sporothrix schenckii ATCC58251,fluconazole,HMPREF1624_01477,False,hypothetical protein
+Sporothrix schenckii ATCC58251,itraconazole,HMPREF1624_02728,False,transcriptional activator HAP5
+Sporothrix schenckii ATCC58251,itraconazole,HMPREF1624_01477,False,hypothetical protein
+Sporothrix schenckii ATCC58251,micafungin,HMPREF1624_08332,False,"1,3-beta-glucan synthase component FKS1"
+Sporothrix schenckii ATCC58251,voriconazole,HMPREF1624_01477,False,hypothetical protein
+Histoplasma capsulatum G186AR,flucytosine,HCBG_02188,False,uracil phosphoribosyltransferase
+Histoplasma capsulatum G186AR,azoles,HCBG_08663,False,ABC drug exporter AtrF
+Histoplasma capsulatum G186AR,azoles,HCBG_07766,False,ABC transporter
+Histoplasma capsulatum G186AR,azoles,HCBG_04961,False,ABC transporter
+Histoplasma capsulatum G186AR,azoles,HCBG_00215,False,ABC transporter CDR4
+Histoplasma capsulatum G186AR,caspofungin,HCBG_02657,False,glucan synthase
+Histoplasma capsulatum G186AR,fluconazole,HCBG_09081,False,lanosterol 14-alpha-demethylase
+Histoplasma capsulatum G186AR,fluconazole,HCBG_00405,False,cytochrome P450 sterol 14 alpha-demethylase
+Histoplasma capsulatum G186AR,itraconazole,HCBG_09081,False,lanosterol 14-alpha-demethylase
+Histoplasma capsulatum G186AR,itraconazole,HCBG_08879,False,CCAAT-binding factor complex subunit HapE
+Histoplasma capsulatum G186AR,itraconazole,HCBG_03969,False,protoheme IX farnesyltransferase
+Histoplasma capsulatum G186AR,itraconazole,HCBG_00405,False,cytochrome P450 sterol 14 alpha-demethylase
+Histoplasma capsulatum G186AR,micafungin,HCBG_02657,False,glucan synthase
+Histoplasma capsulatum G186AR,voriconazole,HCBG_09081,False,lanosterol 14-alpha-demethylase
+Histoplasma capsulatum G186AR,voriconazole,HCBG_00405,False,cytochrome P450 sterol 14 alpha-demethylase
+Coccidioides immitis H538.4,flucytosine,CIHG_00729,False,uracil phosphoribosyltransferase
+Coccidioides immitis H538.4,azoles,CIHG_02380,False,pleiotropic ABC efflux transporter of multiple drugs
+Coccidioides immitis H538.4,azoles,CIHG_09915,False,ABC transporter
+Coccidioides immitis H538.4,caspofungin,CIHG_05825,False,"1,3-beta-glucan synthase component GLS2"
+Coccidioides immitis H538.4,caspofungin,CIHG_05826,False,"1,3-beta-glucan synthase component bgs2"
+Coccidioides immitis H538.4,fluconazole,CIHG_02429,False,cytochrome P450 51
+Coccidioides immitis H538.4,fluconazole,CIHG_09980,False,cytochrome P450 51
+Coccidioides immitis H538.4,itraconazole,CIHG_02429,False,cytochrome P450 51
+Coccidioides immitis H538.4,itraconazole,CIHG_04463,False,nuclear transcription factor Y subunit C-4
+Coccidioides immitis H538.4,itraconazole,CIHG_09980,False,cytochrome P450 51
+Coccidioides immitis H538.4,micafungin,CIHG_05825,False,"1,3-beta-glucan synthase component GLS2"
+Coccidioides immitis H538.4,micafungin,CIHG_05826,False,"1,3-beta-glucan synthase component bgs2"
+Coccidioides immitis H538.4,voriconazole,CIHG_02429,False,cytochrome P450 51
+Coccidioides immitis H538.4,voriconazole,CIHG_09980,False,cytochrome P450 51
+Paracoccidioides brasiliensis Pb03,flucytosine,PABG_05584,False,uracil phosphoribosyltransferase
+Paracoccidioides brasiliensis Pb03,azoles,PABG_01584,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,azoles,PABG_03691,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,azoles,PABG_05655,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,azoles,PABG_12450,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,caspofungin,PABG_04524,False,"1,3-beta-glucan synthase component FKS1"
+Paracoccidioides brasiliensis Pb03,fluconazole,PABG_01406,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,itraconazole,PABG_00651,False,protoheme IX farnesyltransferase
+Paracoccidioides brasiliensis Pb03,itraconazole,PABG_01406,False,hypothetical protein
+Paracoccidioides brasiliensis Pb03,itraconazole,PABG_12156,False,transcriptional activator HAP5
+Paracoccidioides brasiliensis Pb03,micafungin,PABG_04524,False,"1,3-beta-glucan synthase component FKS1"
+Paracoccidioides brasiliensis Pb03,voriconazole,PABG_01406,False,hypothetical protein
+Trichophyton rubrum CBS 118892,flucytosine,TERG_04475,False,hypothetical protein
+Trichophyton rubrum CBS 118892,azoles,TERG_02508,False,hypothetical protein
+Trichophyton rubrum CBS 118892,azoles,TERG_04227,False,hypothetical protein
+Trichophyton rubrum CBS 118892,caspofungin,TERG_01127,False,"1,3-beta-glucan synthase component FKS1"
+Trichophyton rubrum CBS 118892,caspofungin,TERG_05496,False,protoheme IX farnesyltransferase
+Trichophyton rubrum CBS 118892,fluconazole,TERG_01703,False,hypothetical protein
+Trichophyton rubrum CBS 118892,fluconazole,TERG_02984,False,hypothetical protein
+Trichophyton rubrum CBS 118892,itraconazole,TERG_01703,False,hypothetical protein
+Trichophyton rubrum CBS 118892,itraconazole,TERG_02984,False,hypothetical protein
+Trichophyton rubrum CBS 118892,itraconazole,TERG_05496,False,protoheme IX farnesyltransferase
+Trichophyton rubrum CBS 118892,micafungin,TERG_01127,False,"1,3-beta-glucan synthase component FKS1"
+Trichophyton rubrum CBS 118892,voriconazole,TERG_01703,False,hypothetical protein
+Trichophyton rubrum CBS 118892,voriconazole,TERG_02984,False,hypothetical protein
+Microsporum canis CBS 113480,flucytosine,MCYG_01927,False,uracil phosphoribosyltransferase
+Microsporum canis CBS 113480,azoles,MCYG_01980,False,ATP-binding cassette transporter
+Microsporum canis CBS 113480,azoles,MCYG_06743,False,brefeldin A resistance protein
+Microsporum canis CBS 113480,azoles,MCYG_07449,False,ABC transporter
+Microsporum canis CBS 113480,azoles,MCYG_08227,False,ABC transporter
+Microsporum canis CBS 113480,caspofungin,MCYG_02678,False,protoheme IX farnesyltransferase
+Microsporum canis CBS 113480,caspofungin,MCYG_03244,False,"1,3-beta-glucan synthase component GLS2"
+Microsporum canis CBS 113480,fluconazole,MCYG_07010,False,cytochrome P450 51
+Microsporum canis CBS 113480,fluconazole,MCYG_07307,False,cytochrome P450 51
+Microsporum canis CBS 113480,itraconazole,MCYG_02678,False,protoheme IX farnesyltransferase
+Microsporum canis CBS 113480,itraconazole,MCYG_05272,False,CCAAT-binding factor complex subunit HapE
+Microsporum canis CBS 113480,itraconazole,MCYG_07010,False,cytochrome P450 51
+Microsporum canis CBS 113480,itraconazole,MCYG_07307,False,cytochrome P450 51
+Microsporum canis CBS 113480,micafungin,MCYG_03244,False,"1,3-beta-glucan synthase component GLS2"
+Microsporum canis CBS 113480,voriconazole,MCYG_07010,False,cytochrome P450 51
+Microsporum canis CBS 113480,voriconazole,MCYG_07307,False,cytochrome P450 51
+Fusarium graminearum PH.1,flucytosine,FGSG_07475,False,uracil phosphoribosyltransferase
+Fusarium graminearum PH.1,azoles,FGSG_04580,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_03882,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_03735,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_02870,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_02847,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_07383,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_08830,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_08312,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_08309,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_09329,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_10577,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_11272,False,hypothetical protein
+Fusarium graminearum PH.1,azoles,FGSG_11240,False,hypothetical protein
+Fusarium graminearum PH.1,caspofungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
+Fusarium graminearum PH.1,fluconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH.1,fluconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH.1,fluconazole,FGSG_11024,False,cytochrome P450 51
+Fusarium graminearum PH.1,itraconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH.1,itraconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH.1,itraconazole,FGSG_11024,False,cytochrome P450 51
+Fusarium graminearum PH.1,micafungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
+Fusarium graminearum PH.1,voriconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH.1,voriconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH.1,voriconazole,FGSG_11024,False,cytochrome P450 51
+Exophiala mesophila CBS 40295,flucytosine,PV10_05542,False,uracil phosphoribosyltransferase
+Exophiala mesophila CBS 40295,azoles,PV10_09203,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_08426,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_06197,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_04312,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_02380,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_02898,False,hypothetical protein%2C variant
+Exophiala mesophila CBS 40295,azoles,PV10_03185,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_00779,False,hypothetical protein
+Exophiala mesophila CBS 40295,azoles,PV10_01361,False,hypothetical protein%2C variant
+Exophiala mesophila CBS 40295,azoles,PV10_01362,False,hypothetical protein
+Exophiala mesophila CBS 40295,caspofungin,PV10_00705,False,"1,3-beta-glucan synthase component FKS1"
+Exophiala mesophila CBS 40295,fluconazole,PV10_06729,False,hypothetical protein
+Exophiala mesophila CBS 40295,fluconazole,PV10_02323,False,hypothetical protein
+Exophiala mesophila CBS 40295,itraconazole,PV10_05519,False,hypothetical protein
+Exophiala mesophila CBS 40295,itraconazole,PV10_06729,False,hypothetical protein
+Exophiala mesophila CBS 40295,itraconazole,PV10_01998,False,protoheme IX farnesyltransferase
+Exophiala mesophila CBS 40295,itraconazole,PV10_02323,False,hypothetical protein
+Exophiala mesophila CBS 40295,micafungin,PV10_00705,False,"1,3-beta-glucan synthase component FKS1"
+Exophiala mesophila CBS 40295,voriconazole,PV10_06729,False,hypothetical protein
+Exophiala mesophila CBS 40295,voriconazole,PV10_02323,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,flucytosine,Z520_12305,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_11453,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_11424,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_05127,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_04261,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_04553,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_01984,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_01538,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,azoles,Z520_00463,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,caspofungin,Z520_01031,False,"1,3-beta-glucan synthase component FKS1"
+Fonsecaea multimorphosa CBS 102226,fluconazole,Z520_06611,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,fluconazole,Z520_01512,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,itraconazole,Z520_08373,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,itraconazole,Z520_06611,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,itraconazole,Z520_06203,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,itraconazole,Z520_01512,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,micafungin,Z520_01031,False,"1,3-beta-glucan synthase component FKS1"
+Fonsecaea multimorphosa CBS 102226,voriconazole,Z520_06611,False,hypothetical protein
+Fonsecaea multimorphosa CBS 102226,voriconazole,Z520_01512,False,hypothetical protein

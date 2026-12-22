@@ -1,0 +1,188 @@
+accession,gene_id,best_ref,best_ref_score,family,rbh,rbh_refs
+GCF_000002655.1,AFUA_6G12400,CQT|Aspergillus_fumigatus|Fks,4519.580078125,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000149615.1,ATEG_03278,CQT|Aspergillus_fumigatus|Fks,4112.39111328125,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000836435.1,Z520_01031,CQT|Aspergillus_fumigatus|Fks,3635.66552734375,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000836275.1,PV10_00705,CQT|Aspergillus_fumigatus|Fks,3610.5390625,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000150115.1,HCBG_02657,CQT|Aspergillus_fumigatus|Fks,3627.461181640625,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCA_000150475.2,PABG_04524,CQT|Aspergillus_fumigatus|Fks,3624.7080078125,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCA_002759435.2,B9J08_000964,ID|Candida auris|B9J08_000964|Fks,4448.349609375,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000182965.3,C1_02420C_A,ID|Candida albicans|C1_02420C_A|Fks,4479.1376953125,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000151425.1,TERG_01127,CQT|Aspergillus_fumigatus|Fks,3586.225341796875,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000151145.1,MCYG_03244,CQT|Aspergillus_fumigatus|Fks,3576.648193359375,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCA_000474925.1,HMPREF1624_08332,CQT|Aspergillus_fumigatus|Fks,3376.82275390625,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000240135.3,FGSG_07946,CQT|Aspergillus_fumigatus|Fks,3286.245849609375,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000820605.1,SPBR_04029,CQT|Aspergillus_fumigatus|Fks,3253.153076171875,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000149245.1,CNAG_06508,CQT|Aspergillus_fumigatus|Fks,2448.625244140625,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000182965.3,CR_00850C_A,CQT|Aspergillus_fumigatus|Fks,2052.3955078125,Fks,False,
+GCA_002759435.2,B9J08_001020,CQT|Aspergillus_fumigatus|Fks,1888.820068359375,Fks,False,
+GCA_000149815.1,CIHG_05825,CQT|Aspergillus_fumigatus|Fks,1896.6544189453125,Fks,True,CQT|Aspergillus_fumigatus|Fks;CQT|Candida_dubliniensis|Fks;CQT|Candida_metapsilosis|Fks
+GCF_000182965.3,C1_05600W_A,CQT|Aspergillus_fumigatus|Fks,1632.3572998046875,Fks,False,
+GCA_000149815.1,CIHG_05826,CQT|Aspergillus_fumigatus|Fks,1422.736328125,Fks,False,
+GCF_000002655.1,AFUA_4G06890,ID|Aspergillus fumigatus|AFUA_4G06890|Cyp51,1200.1129150390625,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000182965.3,C5_00660C_A,ID|Candida albicans|C5_00660C_A|Cyp51,1231.074462890625,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000151145.1,MCYG_07010,ID|Aspergillus fumigatus|AFUA_4G06890|Cyp51,943.1542358398438,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000151425.1,TERG_02984,ID|Aspergillus fumigatus|AFUA_4G06890|Cyp51,909.4373168945312,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000149615.1,ATEG_05917,CQT|Aspergillus_terreus|Cyp51,1190.2938232421875,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000150115.1,HCBG_00405,ID|Aspergillus fumigatus|AFUA_4G06890|Cyp51,864.6084594726562,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCA_002759435.2,B9J08_001448,ID|Candida auris|B9J08_001448|Cyp51,1218.7490234375,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000240135.3,FGSG_04092,CQT|Colletotrichum_acutatum|Cyp51,801.4865112304688,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000002655.1,AFUA_7G03740,CQT|Histoplasma_capsulatum|Cyp51,899.4708862304688,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCF_000149615.1,ATEG_02850,CQT|Histoplasma_capsulatum|Cyp51,870.5184326171875,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCF_000150115.1,HCBG_09081,CQT|Histoplasma_capsulatum|Cyp51,1172.200927734375,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCA_000149815.1,CIHG_02429,ID|Aspergillus fumigatus|AFUA_4G06890|Cyp51,726.43310546875,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCA_000150475.2,PABG_01406,CQT|Histoplasma_capsulatum|Cyp51,1019.9389038085938,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000240135.3,FGSG_01000,CQT|Fusarium_fujikuroi|Cyp51,1158.8677978515625,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCF_000151145.1,MCYG_07307,CQT|Histoplasma_capsulatum|Cyp51,907.6519165039062,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCF_000151425.1,TERG_01703,CQT|Histoplasma_capsulatum|Cyp51,904.16845703125,Cyp51,True,CQT|Blumeria_graminis|Cyp51;CQT|Blumeria_graminis_hordei|Cyp51;CQT|Candida_albicans|Cyp51
+GCA_000474925.1,HMPREF1624_01477,CQT|Fusarium_fujikuroi|Cyp51,928.1598510742188,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000836275.1,PV10_02323,CQT|Zymoseptoria_tritici|Cyp51,750.4114990234375,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000820605.1,SPBR_08369,CQT|Fusarium_fujikuroi|Cyp51,926.5194702148438,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000836435.1,Z520_06611,CQT|Zymoseptoria_tritici|Cyp51,748.2361450195312,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000240135.3,FGSG_11024,CQT|Histoplasma_capsulatum|Cyp51,623.5681762695312,Cyp51,False,
+GCF_000836275.1,PV10_06729,CQT|Histoplasma_capsulatum|Cyp51,620.7901000976562,Cyp51,False,
+GCF_000836435.1,Z520_01512,CQT|Histoplasma_capsulatum|Cyp51,632.5795288085938,Cyp51,False,
+GCF_000149245.1,CNAG_00040,ID|Cryptococcus neoformans|CNAG_00040|Cyp51,1269.2677001953125,Cyp51,True,CQT|Aspergillus_awamori|Cyp51;CQT|Aspergillus_niger|Cyp51;CQT|Aspergillus_terreus|Cyp51
+GCF_000149615.1,ATEG_10302,CQT|Histoplasma_capsulatum|Cyp51,538.109375,Cyp51,False,
+GCF_000149615.1,ATEG_08156,,,,False,
+GCF_000002655.1,AFUA_4G08340,SC|COX10|Cox10,226.79771423339844,Cox10,True,SC|COX10|Cox10
+GCA_000149815.1,CIHG_09980,CQT|Histoplasma_capsulatum|Cyp51,449.7079772949219,Cyp51,False,
+GCF_000149245.1,CNAG_02337,ID|Cryptococcus neoformans|CNAG_02337|Fur1,513.5982666015625,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000149245.1,CNAG_03322,CQT|Cryptococcus_deuterogattii|Uxs1,939.7237548828125,Uxs1,True,CQT|Cryptococcus_deuterogattii|Uxs1
+GCF_000002655.1,AFUA_2G01260,,,,False,
+GCF_000149615.1,ATEG_05362,SC|COX10|Cox10,250.9940643310547,Cox10,True,SC|COX10|Cox10
+GCF_000149245.1,CNAG_01242,CQT|Candida_albicans|Cap1,26.893468856811523,Cap1,False,
+GCF_000149245.1,CNAG_05153,,,,False,
+GCA_000474925.1,HMPREF1624_00629,ID|Cryptococcus neoformans|CNAG_02337|Fur1,336.3604736328125,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000820605.1,SPBR_07698,ID|Cryptococcus neoformans|CNAG_02337|Fur1,336.3708190917969,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000836435.1,Z520_12305,ID|Cryptococcus neoformans|CNAG_02337|Fur1,323.79327392578125,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000836275.1,PV10_05542,ID|Cryptococcus neoformans|CNAG_02337|Fur1,320.86358642578125,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000149615.1,ATEG_09482,ID|Cryptococcus neoformans|CNAG_02337|Fur1,323.0260925292969,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000151145.1,MCYG_01927,ID|Cryptococcus neoformans|CNAG_02337|Fur1,317.04974365234375,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCA_000149815.1,CIHG_00729,ID|Cryptococcus neoformans|CNAG_02337|Fur1,312.3223571777344,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCA_000150475.2,PABG_05584,ID|Cryptococcus neoformans|CNAG_02337|Fur1,307.8377990722656,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000002655.1,AFUA_6G05300,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,617.6234741210938,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000002655.1,AFUA_5G05460,ID|Cryptococcus neoformans|CNAG_02337|Fur1,317.2046203613281,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000149245.1,CNAG_05222,,,,False,
+GCF_000240135.3,FGSG_07475,ID|Cryptococcus neoformans|CNAG_02337|Fur1,301.659423828125,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000151425.1,TERG_04475,ID|Cryptococcus neoformans|CNAG_02337|Fur1,297.9095458984375,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000002655.1,AFUA_1G14330,CQT|Candida_albicans|Cdr1,1664.551025390625,Cdr1,False,
+GCF_000002655.1,AFUA_2G15130,ID|Trichophyton rubrum|TERG_02186|Mdr3,1857.91650390625,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000002655.1,AFUA_5G00790,CQT|Candida_albicans|Cdr1,1541.626220703125,Cdr1,False,
+GCF_000151425.1,TERG_05496,SC|COX10|Cox10,249.1024627685547,Cox10,True,SC|COX10|Cox10
+GCF_000150115.1,HCBG_03969,SC|COX10|Cox10,264.2114562988281,Cox10,True,SC|COX10|Cox10
+GCA_000150475.2,PABG_00651,SC|COX10|Cox10,253.044677734375,Cox10,True,SC|COX10|Cox10
+GCF_000149615.1,ATEG_00635,CQT|Candida_albicans|Cdr1,1636.01953125,Cdr1,True,CQT|Nakaseomyces_glabratus|Cdr1
+GCF_000149615.1,ATEG_07864,ID|Trichophyton rubrum|TERG_02186|Mdr3,1814.9327392578125,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000151145.1,MCYG_02678,SC|COX10|Cox10,246.37338256835938,Cox10,True,SC|COX10|Cox10
+GCF_000182965.3,C5_03390C_A,ID|Candida albicans|C5_03390C_A|Fur1,478.9995422363281,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000149245.1,CNAG_06283,,,,False,
+GCF_000149615.1,ATEG_07138,CQT|Candida_albicans|Cdr1,1629.23291015625,Cdr1,False,
+GCF_000836435.1,Z520_01538,CQT|Candida_albicans|Cdr1,1645.8953857421875,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCA_002759435.2,B9J08_004076,CQT|Candidozyma_auris|Fur1,483.89581298828125,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCA_000149815.1,CIHG_09915,ID|Trichophyton rubrum|TERG_02186|Mdr3,2017.6470947265625,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000002655.1,AFUA_3G01400,ID|Trichophyton rubrum|TERG_02508|Mdr1,1047.72314453125,Mdr1,False,
+GCA_000150475.2,PABG_01584,CQT|Candida_albicans|Cdr1,1585.99951171875,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCA_000150475.2,PABG_03691,ID|Trichophyton rubrum|TERG_02186|Mdr3,1729.0400390625,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000149615.1,ATEG_09091,CQT|Candida_albicans|Cdr1,1058.462890625,Cdr1,False,
+GCF_000150115.1,HCBG_00215,CQT|Candida_albicans|Cdr1,1624.312744140625,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCF_000149245.1,CNAG_04098,CQT|Candida_albicans|Cdr1,1649.805908203125,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1;CQT|Saccharomyces_paradoxus|Cdr1
+GCF_000149245.1,CNAG_01681,CQT|Cryptococcus_neoformans|Fcy2,1186.8919677734375,Fcy2,True,CQT|Clavispora_lusitaniae|Fcy2;CQT|Cryptococcus_neoformans|Fcy2;SC|FCY2|Fcy2
+GCF_000149615.1,ATEG_06319,CQT|Candida_albicans|Cdr1,1664.3756103515625,Cdr1,True,CQT|Candida_albicans|Cdr1
+GCF_000002655.1,AFUA_6G04360,ID|Trichophyton rubrum|TERG_02508|Mdr1,1078.45458984375,Mdr1,False,
+GCF_000149615.1,ATEG_08878,CQT|Candida_albicans|Cdr1,1543.31103515625,Cdr1,False,
+GCF_000240135.3,FGSG_09329,CQT|Candida_albicans|Cdr1,1513.9039306640625,Cdr1,False,
+GCF_000149615.1,ATEG_03243,CQT|Candida_albicans|Cdr1,1489.1112060546875,Cdr1,False,
+GCF_000149245.1,CNAG_00869,CQT|Candida_albicans|Cdr1,1617.9366455078125,Cdr1,True,CQT|Nakaseomyces_glabratus|Cdr1
+GCF_000836275.1,PV10_09203,CQT|Candida_albicans|Cdr1,1586.202880859375,Cdr1,False,
+GCF_000240135.3,FGSG_08312,CQT|Candida_albicans|Cdr1,1611.964111328125,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCF_000836435.1,Z520_11424,CQT|Candida_albicans|Cdr1,1583.938232421875,Cdr1,False,
+GCF_000836275.1,PV10_01362,CQT|Candida_albicans|Cdr1,1642.495849609375,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCF_000182965.3,C2_06470W_A,ID|Candida albicans|C2_06470W_A|Rta2,1003.8853759765625,Rta2,True,CQT|Candida_albicans|Rta2;ID|Candida albicans|C2_06470W_A|Rta2
+GCF_000836435.1,Z520_01984,ID|Trichophyton rubrum|TERG_02508|Mdr1,2069.043701171875,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000002655.1,AFUA_1G17440,CQT|Candida_albicans|Cdr1,1598.508056640625,Cdr1,False,
+GCF_000820605.1,SPBR_02187,CQT|Candida_albicans|Cdr1,1600.6197509765625,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCA_000474925.1,HMPREF1624_02339,CQT|Candida_albicans|Cdr1,1599.69287109375,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCF_000150115.1,HCBG_04961,ID|Trichophyton rubrum|TERG_02186|Mdr3,1633.635986328125,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000240135.3,FGSG_04580,CQT|Candida_albicans|Cdr1,1565.0166015625,Cdr1,False,
+GCF_000149615.1,ATEG_07017,ID|Trichophyton rubrum|TERG_02508|Mdr1,1083.00439453125,Mdr1,False,
+GCF_000002655.1,AFUA_5G09460,ID|Trichophyton rubrum|TERG_02508|Mdr1,996.110107421875,Mdr1,False,
+GCF_000151145.1,MCYG_07449,ID|Trichophyton rubrum|TERG_02186|Mdr3,1862.282958984375,Mdr3,True,ID|Trichophyton rubrum|TERG_02186|Mdr3
+GCF_000149615.1,ATEG_01482,ID|Trichophyton rubrum|TERG_02508|Mdr1,975.9773559570312,Mdr1,False,
+GCF_000149245.1,CNAG_07680,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,158.10787963867188,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000836275.1,PV10_00779,ID|Trichophyton rubrum|TERG_02508|Mdr1,2047.6358642578125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000836275.1,PV10_03185,CQT|Candida_albicans|Cdr1,1503.7576904296875,Cdr1,False,
+GCA_000150475.2,PABG_12156,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,424.10382080078125,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000150115.1,HCBG_08879,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,472.4697570800781,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000149615.1,ATEG_06504,ID|Trichophyton rubrum|TERG_02508|Mdr1,986.276123046875,Mdr1,False,
+GCF_000149615.1,ATEG_09933,ID|Trichophyton rubrum|TERG_02508|Mdr1,1063.83154296875,Mdr1,False,
+GCF_000149615.1,ATEG_00063,CQT|Candida_albicans|Cdr1,1358.2257080078125,Cdr1,False,
+GCF_000149615.1,ATEG_05640,CQT|Candida_albicans|Cdr1,1451.5206298828125,Cdr1,False,
+GCF_000240135.3,FGSG_11272,CQT|Candida_albicans|Cdr1,1507.5347900390625,Cdr1,False,
+GCA_000150475.2,PABG_05655,ID|Trichophyton rubrum|TERG_02508|Mdr1,2266.736572265625,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000150115.1,HCBG_07766,ID|Trichophyton rubrum|TERG_02508|Mdr1,2297.236083984375,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000240135.3,FGSG_03735,CQT|Nakaseomyces_glabratus|Pdr15,1324.2060546875,Pdr15,False,
+GCF_000240135.3,FGSG_08830,CQT|Saccharomyces_paradoxus|Cdr1,1038.31005859375,Cdr1,False,
+GCA_000474925.1,HMPREF1624_04293,ID|Trichophyton rubrum|TERG_02508|Mdr1,1750.8699951171875,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000820605.1,SPBR_05490,ID|Trichophyton rubrum|TERG_02508|Mdr1,1750.01220703125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000240135.3,FGSG_07383,ID|Trichophyton rubrum|TERG_02508|Mdr1,1095.5518798828125,Mdr1,False,
+GCF_000151145.1,MCYG_06743,ID|Trichophyton rubrum|TERG_02508|Mdr1,984.55517578125,Mdr1,False,
+GCF_000240135.3,FGSG_03882,ID|Trichophyton rubrum|TERG_02508|Mdr1,1772.1134033203125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000149615.1,ATEG_00304,ID|Trichophyton rubrum|TERG_02508|Mdr1,2000.8848876953125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000151425.1,TERG_04227,ID|Trichophyton rubrum|TERG_02508|Mdr1,960.7821655273438,Mdr1,False,
+GCF_000836435.1,Z520_11453,ID|Trichophyton rubrum|TERG_02508|Mdr1,1711.8922119140625,Mdr1,False,
+GCF_000149245.1,CNAG_00613,ID|Cryptococcus neoformans|CNAG_00613|Fcy1,375.24652099609375,Fcy1,True,CQT|Candida_dubliniensis|Fcy1;CQT|Clavispora_lusitaniae|Fcy1;CQT|Cryptococcus_neoformans|Fcy1
+GCF_000182965.3,C1_08070W_A,CQT|Candida_albicans|Cdr1,2136.45458984375,Cdr1,False,
+GCF_000836435.1,Z520_04553,ID|Trichophyton rubrum|TERG_02508|Mdr1,1088.3817138671875,Mdr1,False,
+GCF_000002655.1,AFUA_5G02260,ID|Trichophyton rubrum|TERG_02508|Mdr1,1869.4073486328125,Mdr1,False,
+GCF_000182965.3,C3_05220W_A,CQT|Candida_albicans|Cdr1,3511.95263671875,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCA_000149815.1,CIHG_02380,ID|Trichophyton rubrum|TERG_02508|Mdr1,2383.94140625,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000836435.1,Z520_05127,ID|Trichophyton rubrum|TERG_02508|Mdr1,1009.8817749023438,Mdr1,False,
+GCF_000151425.1,TERG_02508,ID|Trichophyton rubrum|TERG_02508|Mdr1,3650.03955078125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000836275.1,PV10_02380,ID|Trichophyton rubrum|TERG_02508|Mdr1,1044.669189453125,Mdr1,False,
+GCF_000836435.1,Z520_00463,ID|Trichophyton rubrum|TERG_02508|Mdr1,1861.3277587890625,Mdr1,False,
+GCF_000149245.1,CNAG_00730,ID|Trichophyton rubrum|TERG_02508|Mdr1,1022.87451171875,Mdr1,False,
+GCA_002759435.2,B9J08_000164,CQT|Candida_albicans|Cdr1,2539.97998046875,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1;CQT|Saccharomyces_paradoxus|Cdr1
+GCF_000240135.3,FGSG_08309,CQT|Nakaseomyces_glabratus|Cdr1,962.4116821289062,Cdr1,False,
+GCF_000836275.1,PV10_04312,ID|Trichophyton rubrum|TERG_02508|Mdr1,1037.3883056640625,Mdr1,False,
+GCF_000820605.1,SPBR_05469,ID|Trichophyton rubrum|TERG_02508|Mdr1,849.0576171875,Mdr1,False,
+GCA_000474925.1,HMPREF1624_04362,ID|Trichophyton rubrum|TERG_02508|Mdr1,850.31787109375,Mdr1,False,
+GCF_000151145.1,MCYG_05272,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,430.5963134765625,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000836275.1,PV10_06197,ID|Trichophyton rubrum|TERG_02508|Mdr1,1703.6112060546875,Mdr1,False,
+GCA_002759435.2,B9J08_000479,CQT|Candida_albicans|Cdr1,2053.00634765625,Cdr1,True,CQT|Nakaseomyces_glabratus|Cdr1
+GCF_000002655.1,AFUA_3G07300,ID|Trichophyton rubrum|TERG_02508|Mdr1,1937.080810546875,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000151145.1,MCYG_08227,ID|Trichophyton rubrum|TERG_02508|Mdr1,2974.059814453125,Mdr1,True,ID|Trichophyton rubrum|TERG_02508|Mdr1
+GCF_000836275.1,PV10_01361,ID|Trichophyton rubrum|TERG_02508|Mdr1,1029.380126953125,Mdr1,False,
+GCF_000240135.3,FGSG_02847,CQT|Candida_albicans|Cdr1,1438.2755126953125,Cdr1,False,
+GCF_000182965.3,C3_04070C_A,CQT|Candida_albicans|Cdr1,2565.534423828125,Cdr1,False,
+GCF_000150115.1,HCBG_02188,ID|Candida albicans|C5_03390C_A|Fur1,205.4315948486328,Fur1,True,CQT|Candida_albicans|Fur1;CQT|Candidozyma_auris|Fur1;CQT|Cryptococcus_neoformans|Fur1
+GCF_000002655.1,AFUA_6G08020,ID|Trichophyton rubrum|TERG_02508|Mdr1,1098.8533935546875,Mdr1,False,
+GCF_000150115.1,HCBG_08663,ID|Trichophyton rubrum|TERG_02508|Mdr1,1029.65478515625,Mdr1,False,
+GCF_000240135.3,FGSG_10577,ID|Trichophyton rubrum|TERG_02508|Mdr1,818.9146118164062,Mdr1,False,
+GCA_002759435.2,B9J08_002451,CQT|Candida_albicans|Cdr1,2085.837890625,Cdr1,False,
+GCF_000151145.1,MCYG_01980,CQT|Candida_albicans|Cdr1,1481.3101806640625,Cdr1,True,CQT|Candida_albicans|Cdr1;CQT|Nakaseomyces_glabratus|Cdr1;CQT|Saccharomyces_cerevisiae|Cdr1
+GCF_000182965.3,C6_03840C_A,ID|Trichophyton rubrum|TERG_02508|Mdr1,1268.2735595703125,Mdr1,False,
+GCF_000240135.3,FGSG_11240,ID|Trichophyton rubrum|TERG_02508|Mdr1,1623.66650390625,Mdr1,False,
+GCF_000182965.3,C3_04890W_A,CQT|Candida_albicans|Cdr1,3013.4345703125,Cdr1,False,
+GCF_000149615.1,ATEG_05854,ID|Trichophyton rubrum|TERG_02508|Mdr1,1098.5882568359375,Mdr1,False,
+GCF_000240135.3,FGSG_02870,ID|Trichophyton rubrum|TERG_02508|Mdr1,1148.5172119140625,Mdr1,False,
+GCF_000836275.1,PV10_08426,ID|Trichophyton rubrum|TERG_02508|Mdr1,964.9923095703125,Mdr1,False,
+GCA_002759435.2,B9J08_001125,ID|Trichophyton rubrum|TERG_02508|Mdr1,1304.0675048828125,Mdr1,False,
+GCF_000836275.1,PV10_02898,ID|Trichophyton rubrum|TERG_02508|Mdr1,1139.147216796875,Mdr1,False,
+GCF_000149245.1,CNAG_07799,ID|Trichophyton rubrum|TERG_02508|Mdr1,1019.6516723632812,Mdr1,False,
+GCF_000836435.1,Z520_04261,ID|Trichophyton rubrum|TERG_02508|Mdr1,1141.8172607421875,Mdr1,False,
+GCF_000820605.1,SPBR_04049,ID|Trichophyton rubrum|TERG_02508|Mdr1,1467.79638671875,Mdr1,False,
+GCF_000149615.1,ATEG_05632,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,412.6819152832031,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCA_000149815.1,CIHG_04463,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,402.5308837890625,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000836435.1,Z520_08373,SC|COX10|Cox10,217.89602661132812,Cox10,True,SC|COX10|Cox10
+GCF_000149245.1,CNAG_04263,,,,False,
+GCF_000002655.1,AFUA_4G01050,ID|Trichophyton rubrum|TERG_02508|Mdr1,969.1224975585938,Mdr1,False,
+GCF_000820605.1,SPBR_06357,CQT|Candida_albicans|Cdr1,919.772705078125,Cdr1,False,
+GCA_000474925.1,HMPREF1624_07625,CQT|Candida_albicans|Cdr1,969.4017944335938,Cdr1,False,
+GCF_000149615.1,ATEG_07321,CQT|Nakaseomyces_glabratus|Pdr15,984.5518188476562,Pdr15,False,
+GCA_000150475.2,PABG_12450,ID|Trichophyton rubrum|TERG_02508|Mdr1,950.5836181640625,Mdr1,False,
+GCA_002759435.2,B9J08_004452,ID|Trichophyton rubrum|TERG_02508|Mdr1,1294.0780029296875,Mdr1,False,
+GCF_000149615.1,ATEG_10369,ID|Trichophyton rubrum|TERG_02508|Mdr1,906.0801391601562,Mdr1,False,
+GCA_000474925.1,HMPREF1624_02728,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,336.9392395019531,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000836435.1,Z520_06203,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,335.5955810546875,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE
+GCF_000836275.1,PV10_01998,SC|COX10|Cox10,211.9987030029297,Cox10,True,SC|COX10|Cox10
+GCF_000836275.1,PV10_05519,ID|Aspergillus fumigatus|AFUA_6G05300|HapE,338.2372131347656,HapE,True,CQT|Aspergillus_fumigatus|HapE;ID|Aspergillus fumigatus|AFUA_6G05300|HapE

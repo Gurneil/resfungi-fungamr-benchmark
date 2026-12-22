@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+Calbicans_SRR13587609_Tac1.1	Tac1	98.879	100	0.0	982	981	981	0	2002	1	981	1	981

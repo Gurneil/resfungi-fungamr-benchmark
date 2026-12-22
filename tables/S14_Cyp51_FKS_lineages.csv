@@ -1,0 +1,46 @@
+family,species,order,gene_id,rbh,lineage,clade_bootstrap
+Cyp51,Aspergillus fumigatus AF293,Eurotiales,AFUA_4G06890,True,Cyp51A,98.0
+Cyp51,Candida albicans SC5314,Saccharomycetales,C5_00660C_A,True,Erg11 (yeast single copy),61.0
+Cyp51,Microsporum canis CBS 113480,Onygenales,MCYG_07010,True,Cyp51A,98.0
+Cyp51,Trichophyton rubrum CBS 118892,Onygenales,TERG_02984,True,Cyp51A,98.0
+Cyp51,Aspergillus terreus NIH264,Eurotiales,ATEG_05917,True,Cyp51A,98.0
+Cyp51,Histoplasma capsulatum G186AR,Onygenales,HCBG_00405,True,Cyp51A,98.0
+Cyp51,Candida auris B8441,Saccharomycetales,B9J08_001448,True,Erg11 (yeast single copy),61.0
+Cyp51,Fusarium graminearum PH.1,Hypocreales,FGSG_04092,True,Cyp51A,98.0
+Cyp51,Aspergillus fumigatus AF293,Eurotiales,AFUA_7G03740,True,Cyp51B,26.0
+Cyp51,Aspergillus terreus NIH264,Eurotiales,ATEG_02850,True,Cyp51B,26.0
+Cyp51,Histoplasma capsulatum G186AR,Onygenales,HCBG_09081,True,Cyp51B,26.0
+Cyp51,Coccidioides immitis H538.4,Onygenales,CIHG_02429,True,Cyp51A,98.0
+Cyp51,Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01406,True,Cyp51B,26.0
+Cyp51,Fusarium graminearum PH.1,Hypocreales,FGSG_01000,True,Cyp51B,26.0
+Cyp51,Microsporum canis CBS 113480,Onygenales,MCYG_07307,True,Cyp51B,26.0
+Cyp51,Trichophyton rubrum CBS 118892,Onygenales,TERG_01703,True,Cyp51B,26.0
+Cyp51,Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_01477,True,Cyp51B,26.0
+Cyp51,Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02323,True,Cyp51B,26.0
+Cyp51,Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08369,True,Cyp51B,26.0
+Cyp51,Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06611,True,Cyp51B,26.0
+Cyp51,Fusarium graminearum PH.1,Hypocreales,FGSG_11024,False,unassigned,
+Cyp51,Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06729,False,unassigned,
+Cyp51,Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01512,False,unassigned,
+Cyp51,Cryptococcus neoformans H99,Tremellales,CNAG_00040,True,Erg11 (yeast single copy),61.0
+Cyp51,Aspergillus terreus NIH264,Eurotiales,ATEG_10302,False,Cyp51B,26.0
+Cyp51,Coccidioides immitis H538.4,Onygenales,CIHG_09980,False,Cyp51B,26.0
+Fks,Aspergillus fumigatus AF293,Eurotiales,AFUA_6G12400,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Aspergillus terreus NIH264,Eurotiales,ATEG_03278,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01031,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00705,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Histoplasma capsulatum G186AR,Onygenales,HCBG_02657,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04524,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Candida auris B8441,Saccharomycetales,B9J08_000964,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Candida albicans SC5314,Saccharomycetales,C1_02420C_A,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Trichophyton rubrum CBS 118892,Onygenales,TERG_01127,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Microsporum canis CBS 113480,Onygenales,MCYG_03244,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08332,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Fusarium graminearum PH.1,Hypocreales,FGSG_07946,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04029,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Cryptococcus neoformans H99,Tremellales,CNAG_06508,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Candida albicans SC5314,Saccharomycetales,CR_00850C_A,False,unassigned,
+Fks,Candida auris B8441,Saccharomycetales,B9J08_001020,False,unassigned,
+Fks,Coccidioides immitis H538.4,Onygenales,CIHG_05825,True,Fks1/2 (FKS1 lineage),40.0
+Fks,Candida albicans SC5314,Saccharomycetales,C1_05600W_A,False,unassigned,
+Fks,Coccidioides immitis H538.4,Onygenales,CIHG_05826,False,Fks1/2 (FKS1 lineage),40.0

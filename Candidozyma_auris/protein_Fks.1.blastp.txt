@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+PIS58465.1	Fks	99.947	100	0.0	1888	1888	1888	0	3935	1	1888	1	1888

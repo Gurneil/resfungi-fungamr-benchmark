@@ -1,0 +1,1105 @@
+species,order,gene_id,family,drug_class,best_score,tier,n_pubs,retrieved
+Coccidioides immitis H538.4,Onygenales,CIHG_00493,Hym1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_00729,Fur1,flucytosine,1.0,high,1,True
+Coccidioides immitis H538.4,Onygenales,CIHG_01289,Mrr2,azoles,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_01925,Arg2,flucytosine,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02380,Mdr1,azoles,6.0,medium,0,True
+Coccidioides immitis H538.4,Onygenales,CIHG_02429,Cyp51,azoles,1.0,high,42,True
+Coccidioides immitis H538.4,Onygenales,CIHG_02429,Cyp51,echinocandins,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02429,Cyp51,flucytosine,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02447,Ran1,flucytosine,2.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02598,Squalene epoxidase,azoles,7.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02661,Mdr2,azoles,6.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02738,Atp2,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_02824,Erg13,azoles,6.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_03004,Bck1,flucytosine,2.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_03118,Mdr5,azoles,6.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_03430,Upc2,azoles,1.0,high,6,False
+Coccidioides immitis H538.4,Onygenales,CIHG_03723,Csf1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_03804,Fcy2,flucytosine,1.0,high,2,False
+Coccidioides immitis H538.4,Onygenales,CIHG_04355,Erg4,azoles,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_04355,Erg4,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_04463,HapE,azoles,1.0,high,2,True
+Coccidioides immitis H538.4,Onygenales,CIHG_04569,Cox10,azoles,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_04785,Dpb2,flucytosine,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05130,Ncp1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05130,Ncp1,echinocandins,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05130,Ncp1,flucytosine,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05132,Tao3,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05331,Uxs1,flucytosine,2.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05461,Mrr1,azoles,1.0,high,10,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05825,Fks,azoles,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05825,Fks,echinocandins,1.0,high,13,True
+Coccidioides immitis H538.4,Onygenales,CIHG_05875,Tac1,azoles,1.0,high,7,False
+Coccidioides immitis H538.4,Onygenales,CIHG_05970,Cbk1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06002,Mrpl11,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06132,Sui2,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06381,Gfa1,flucytosine,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06415,Mfs1,azoles,6.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06695,Rox1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06856,Dot6,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06910,Erg3,azoles,1.0,high,2,False
+Coccidioides immitis H538.4,Onygenales,CIHG_06910,Erg3,echinocandins,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07107,Dcp2,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07645,Atp1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07779,Aif1,azoles,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07779,Aif1,echinocandins,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07889,Sur1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_07956,Erg10,echinocandins,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08227,Tcb,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08246,Hmg1,azoles,1.0,high,6,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08290,Mfs2,azoles,6.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08305,Sit4,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08407,Erg25,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08416,Fcy1,flucytosine,1.0,high,2,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08710,Csg2,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_08726,Gph1,echinocandins,8.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_09299,Ura6,flucytosine,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_09327,Cdc6,echinocandins,1.0,high,1,False
+Coccidioides immitis H538.4,Onygenales,CIHG_09443,Hypothetical protein,azoles,7.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_09445,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_09915,Mdr3,azoles,6.0,medium,0,True
+Coccidioides immitis H538.4,Onygenales,CIHG_10182,Msh2,azoles,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10182,Msh2,echinocandins,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10182,Msh2,flucytosine,5.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10194,Dhh1,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10272,Erg12,echinocandins,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10456,Erg6,azoles,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10456,Erg6,echinocandins,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10456,Erg6,flucytosine,4.0,medium,0,False
+Coccidioides immitis H538.4,Onygenales,CIHG_10539,Ase1,azoles,7.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_00032,Upc2,azoles,1.0,high,6,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_00295,Squalene epoxidase,azoles,7.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_00341,Erg10,echinocandins,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_00651,Cox10,azoles,1.0,high,1,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_00990,Tao3,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01081,Dot6,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01089,Tcb,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01267,Dpb2,flucytosine,1.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01341,Mfs1,azoles,6.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01388,Gfa1,flucytosine,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01406,Cyp51,azoles,1.0,high,42,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01406,Cyp51,echinocandins,1.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01406,Cyp51,flucytosine,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01505,Erg12,echinocandins,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01584,Cdr1,azoles,4.0,medium,0,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01676,Hap1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01913,Hypothetical protein,azoles,7.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_01914,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02144,Ran1,flucytosine,2.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02275,Erg13,azoles,6.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02475,Hym1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02536,Bck1,flucytosine,2.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02650,Ase1,azoles,7.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_02712,Ura6,flucytosine,1.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03121,Rox1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03230,Cbk1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03234,Mrpl11,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03513,Erg4,azoles,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03513,Erg4,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03568,Erg25,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03630,Erg6,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03630,Erg6,echinocandins,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03630,Erg6,flucytosine,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_03691,Mdr3,azoles,6.0,medium,0,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04524,Fks,azoles,1.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04524,Fks,echinocandins,1.0,high,13,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04552,Tac1,azoles,1.0,high,7,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04789,Uxs1,flucytosine,2.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_04989,Dcp2,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05098,Mrr1,azoles,1.0,high,10,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05334,Csf1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05433,Mfs2,azoles,6.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05440,Aif1,azoles,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05440,Aif1,echinocandins,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05520,Mdr2,azoles,6.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05584,Fur1,flucytosine,1.0,high,1,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05604,Dhh1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05655,Mdr1,azoles,6.0,medium,0,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05783,Fcy1,flucytosine,1.0,high,2,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_05819,Sui2,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_06358,Hmg1,azoles,1.0,high,6,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_06801,Gph1,echinocandins,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_06860,Sur1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_06972,Erg3,azoles,1.0,high,2,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_06972,Erg3,echinocandins,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07285,Atp2,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07478,Msh2,azoles,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07478,Msh2,echinocandins,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07478,Msh2,flucytosine,5.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07608,Sit4,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_07846,Cdc6,echinocandins,1.0,high,1,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_11057,Atp1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_11191,Arg2,flucytosine,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_11244,Ncp1,azoles,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_11244,Ncp1,echinocandins,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_11244,Ncp1,flucytosine,4.0,medium,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_12156,HapE,azoles,1.0,high,2,True
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_12220,Erg2,azoles,8.0,low,0,False
+Paracoccidioides brasiliensis Pb03,Onygenales,PABG_12220,Erg2,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00057,Erg4,azoles,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00057,Erg4,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00245,Erg10,echinocandins,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00323,Mdr2,azoles,6.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00353,Erg12,echinocandins,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00478,Tcb,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00610,Upc2,azoles,1.0,high,6,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00629,Fur1,flucytosine,1.0,high,1,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00871,Pdr1,azoles,1.0,high,10,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00871,Pdr1,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00973,Msh2,azoles,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00973,Msh2,echinocandins,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00973,Msh2,flucytosine,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_00978,Bck1,flucytosine,2.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_01477,Cyp51,azoles,1.0,high,42,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_01477,Cyp51,echinocandins,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_01477,Cyp51,flucytosine,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_01753,Mrr1,azoles,1.0,high,10,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02339,Cdr1,azoles,4.0,medium,0,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02461,Ase1,azoles,7.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02516,Hap1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02542,Gfa1,flucytosine,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02677,Mrpl11,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02705,Mfs2,azoles,6.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02728,HapE,azoles,1.0,high,2,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02841,Gph1,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_02869,Tac1,azoles,1.0,high,7,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03227,Fcy1,flucytosine,1.0,high,2,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03279,Ben1,azoles,6.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03326,Fcy2,flucytosine,1.0,high,2,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03385,Hypothetical protein,azoles,7.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03392,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03503,Hym1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03785,Csg2,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_03870,Cox10,azoles,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04045,Dhh1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04155,Atp1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04188,Mfs1,azoles,6.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04213,Upc2,azoles,1.0,high,6,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04293,Mdr1,azoles,6.0,medium,0,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04530,Tac1,azoles,1.0,high,7,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04606,Erg2,azoles,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04606,Erg2,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04826,Uxs1,flucytosine,2.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04861,Erg13,azoles,6.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_04924,Sur1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05084,Rox1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05178,Ura6,flucytosine,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05198,Cdc6,echinocandins,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05208,Mrr2,azoles,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05899,Tao3,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05900,Ncp1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05900,Ncp1,echinocandins,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05900,Ncp1,flucytosine,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_05958,Csf1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06056,Sui2,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06061,Squalene epoxidase,azoles,7.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06070,Erg25,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06309,Dcp2,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06341,Ran1,flucytosine,2.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06471,Erg3,azoles,1.0,high,2,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06471,Erg3,echinocandins,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_06657,Dot6,echinocandins,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_07007,Aif1,azoles,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_07007,Aif1,echinocandins,5.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_07395,Hmg1,azoles,1.0,high,6,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_07441,Dpb2,flucytosine,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_07488,Arg2,flucytosine,8.0,low,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08332,Fks,azoles,1.0,high,1,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08332,Fks,echinocandins,1.0,high,13,True
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08337,Erg6,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08337,Erg6,echinocandins,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08337,Erg6,flucytosine,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08412,Cbk1,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08514,Atp2,azoles,4.0,medium,0,False
+Sporothrix schenckii ATCC58251,Ophiostomatales,HMPREF1624_08645,Sit4,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000020,Atp1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000026,Ura6,flucytosine,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_000105,Dcp2,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000164,Cdr1,azoles,4.0,medium,0,True
+Candida auris B8441,Saccharomycetales,B9J08_000181,Tao3,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000261,Squalene epoxidase,azoles,7.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000270,Upc2,azoles,1.0,high,6,False
+Candida auris B8441,Saccharomycetales,B9J08_000367,Erg25,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000378,Dot6,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000479,Cdr1,azoles,4.0,medium,0,True
+Candida auris B8441,Saccharomycetales,B9J08_000735,Bck1,flucytosine,2.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_000822,Cbk1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000850,Aif1,azoles,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000850,Aif1,echinocandins,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_000964,Fks,azoles,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_000964,Fks,echinocandins,1.0,high,13,True
+Candida auris B8441,Saccharomycetales,B9J08_000994,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_001307,Csf1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_001448,Cyp51,azoles,1.0,high,42,True
+Candida auris B8441,Saccharomycetales,B9J08_001448,Cyp51,echinocandins,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_001448,Cyp51,flucytosine,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_001667,Dpb2,flucytosine,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_002008,Ase1,azoles,7.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002217,Pdr1,azoles,1.0,high,10,False
+Candida auris B8441,Saccharomycetales,B9J08_002217,Pdr1,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002249,Mfs1,azoles,6.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002289,Dhh1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002317,Mrpl11,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002402,Fcy2,flucytosine,1.0,high,2,False
+Candida auris B8441,Saccharomycetales,B9J08_002435,Fcy2,flucytosine,1.0,high,2,False
+Candida auris B8441,Saccharomycetales,B9J08_002454,Hym1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002632,Gfa1,flucytosine,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002795,Mfs2,azoles,6.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002852,Erg4,azoles,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002852,Erg4,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_002881,HapE,azoles,1.0,high,2,False
+Candida auris B8441,Saccharomycetales,B9J08_003224,Hmg1,azoles,1.0,high,6,False
+Candida auris B8441,Saccharomycetales,B9J08_003276,Gph1,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003383,Sit4,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003508,Atp2,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003663,Mdr2,azoles,6.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003730,Erg10,echinocandins,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003737,Erg3,azoles,1.0,high,2,False
+Candida auris B8441,Saccharomycetales,B9J08_003737,Erg3,echinocandins,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003881,Arg2,flucytosine,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003885,Sur1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_003937,Cdc6,echinocandins,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_003981,Ben1,azoles,6.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004061,Mrr1,azoles,1.0,high,10,False
+Candida auris B8441,Saccharomycetales,B9J08_004076,Fur1,flucytosine,1.0,high,1,True
+Candida auris B8441,Saccharomycetales,B9J08_004089,Rox1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004500,Erg13,azoles,6.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004706,Cox10,azoles,1.0,high,1,False
+Candida auris B8441,Saccharomycetales,B9J08_004709,Ncp1,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004709,Ncp1,echinocandins,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004709,Ncp1,flucytosine,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004819,Tac1,azoles,1.0,high,7,False
+Candida auris B8441,Saccharomycetales,B9J08_004820,Tac1,azoles,1.0,high,7,False
+Candida auris B8441,Saccharomycetales,B9J08_004943,Erg2,azoles,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_004943,Erg2,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005109,Tcb,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005310,Msh2,azoles,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005310,Msh2,echinocandins,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005310,Msh2,flucytosine,5.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005340,Erg6,azoles,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005340,Erg6,echinocandins,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005340,Erg6,flucytosine,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005397,Fcy1,flucytosine,1.0,high,2,False
+Candida auris B8441,Saccharomycetales,B9J08_005438,Pdr1,azoles,1.0,high,10,False
+Candida auris B8441,Saccharomycetales,B9J08_005438,Pdr1,echinocandins,8.0,low,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005525,Erg12,echinocandins,4.0,medium,0,False
+Candida auris B8441,Saccharomycetales,B9J08_005567,Ran1,flucytosine,2.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G04720,Erg2,azoles,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G04720,Erg2,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G05050,Fcy1,flucytosine,1.0,high,2,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G07140,Erg4,azoles,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G07140,Erg4,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G11230,Hmg2,azoles,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G12920,Gph1,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G13340,Csg2,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_1G13800,Mfs2,azoles,6.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G00320,Erg3,azoles,1.0,high,2,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G00320,Erg3,echinocandins,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G02690,Tac1,azoles,1.0,high,7,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G03020,Dot6,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G03700,Hmg1,azoles,1.0,high,6,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G05360,Pdr1,azoles,1.0,high,10,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G05360,Pdr1,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G06190,Dpb2,flucytosine,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G08240,Pdr1,azoles,1.0,high,10,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G08240,Pdr1,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G10280,Uxs1,flucytosine,2.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G11490,Arg2,flucytosine,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G13520,Csf1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G15130,Mdr3,azoles,6.0,medium,0,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G16260,Ase1,azoles,7.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_2G16310,Mrr1,azoles,1.0,high,10,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G01290,Aif1,azoles,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G01290,Aif1,echinocandins,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G05430,Dhh1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G07300,Mdr1,azoles,6.0,medium,0,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G09130,Mrr1,azoles,1.0,high,10,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G09850,Msh2,azoles,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G09850,Msh2,echinocandins,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G09850,Msh2,flucytosine,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G10530,Ran1,flucytosine,2.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G10660,Erg13,azoles,6.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G11080,Bck1,flucytosine,2.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G12480,Hym1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_3G13480,Sui2,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G03630,Erg6,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G03630,Erg6,echinocandins,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G03630,Erg6,flucytosine,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G04680,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G04690,Hypothetical protein,azoles,7.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G04820,Erg25,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G06890,Cyp51,azoles,1.0,high,42,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G06890,Cyp51,echinocandins,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G06890,Cyp51,flucytosine,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G07780,Erg12,echinocandins,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G08340,Cox10,azoles,1.0,high,1,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G10820,Rox1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G11890,Cbk1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_4G11990,Mrpl11,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G01540,Mfs1,azoles,6.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G05460,Fur1,flucytosine,1.0,high,1,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G06070,Mdr2,azoles,6.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G07780,Squalene epoxidase,azoles,7.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G10550,Atp2,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_5G12420,Dcp2,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G04680,Sur1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G05140,Erg3,azoles,1.0,high,2,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G05140,Erg3,echinocandins,5.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G05300,HapE,azoles,1.0,high,2,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G06340,Gfa1,flucytosine,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G10990,Ncp1,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G10990,Ncp1,echinocandins,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G10990,Ncp1,flucytosine,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G11010,Tao3,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G11470,Sit4,azoles,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G12400,Fks,azoles,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_6G12400,Fks,echinocandins,1.0,high,13,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G01840,Tcb,echinocandins,8.0,low,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G01960,Upc2,azoles,1.0,high,6,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G03740,Cyp51,azoles,1.0,high,42,True
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G03740,Cyp51,echinocandins,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G03740,Cyp51,flucytosine,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G03990,Ura6,flucytosine,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_7G04310,Cdc6,echinocandins,1.0,high,1,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_8G04000,Erg10,echinocandins,4.0,medium,0,False
+Aspergillus fumigatus AF293,Eurotiales,AFUA_8G05320,Atp1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00040,Cyp51,azoles,1.0,high,42,True
+Cryptococcus neoformans H99,Tremellales,CNAG_00040,Cyp51,echinocandins,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00040,Cyp51,flucytosine,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00519,Erg3,azoles,1.0,high,2,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00519,Erg3,echinocandins,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00613,Fcy1,flucytosine,1.0,high,2,True
+Cryptococcus neoformans H99,Tremellales,CNAG_00770,Msh2,azoles,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00770,Msh2,echinocandins,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00770,Msh2,flucytosine,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00796,Mdr2,azoles,6.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00854,Erg2,azoles,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00854,Erg2,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_00869,Cdr1,azoles,4.0,medium,0,True
+Cryptococcus neoformans H99,Tremellales,CNAG_00904,Mfs1,azoles,6.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01003,Ncp1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01003,Ncp1,echinocandins,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01003,Ncp1,flucytosine,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01164,Gfa1,flucytosine,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01436,Sit4,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01468,Ase1,azoles,7.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01537,Dhh1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01640,Csf1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01681,Fcy2,flucytosine,1.0,high,2,True
+Cryptococcus neoformans H99,Tremellales,CNAG_01737,Erg25,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_01824,Tcb,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02195,Cdc6,echinocandins,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02337,Fur1,flucytosine,1.0,high,1,True
+Cryptococcus neoformans H99,Tremellales,CNAG_02363,Ben1,azoles,6.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02686,Erg12,echinocandins,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02826,Arg2,flucytosine,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02830,Erg4,azoles,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02830,Erg4,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02840,Aif1,azoles,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02840,Aif1,echinocandins,5.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_02918,Erg10,echinocandins,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03060,Mfs2,azoles,6.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03115,Upc2,azoles,1.0,high,6,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03305,Hym1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03311,Erg13,azoles,6.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03322,Uxs1,flucytosine,2.0,high,1,True
+Cryptococcus neoformans H99,Tremellales,CNAG_03567,Cbk1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03622,Tao3,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03710,Upc2,azoles,1.0,high,6,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03819,Erg6,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03819,Erg6,echinocandins,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03819,Erg6,flucytosine,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_03961,Mrpl11,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_04098,Cdr1,azoles,4.0,medium,0,True
+Cryptococcus neoformans H99,Tremellales,CNAG_04631,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_04755,Bck1,flucytosine,2.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_05149,Cox10,azoles,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_05479,Tac1,azoles,1.0,high,7,False
+Cryptococcus neoformans H99,Tremellales,CNAG_05750,Atp1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_05918,Atp2,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_05935,Ura6,flucytosine,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06425,Pdr1,azoles,1.0,high,10,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06425,Pdr1,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06508,Fks,azoles,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06508,Fks,echinocandins,1.0,high,13,True
+Cryptococcus neoformans H99,Tremellales,CNAG_06534,Hmg1,azoles,1.0,high,6,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06568,Ran1,flucytosine,2.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06634,Dpb2,flucytosine,1.0,high,1,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06666,Gph1,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06829,Squalene epoxidase,azoles,7.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_06903,Dcp2,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_07680,HapE,azoles,1.0,high,2,True
+Cryptococcus neoformans H99,Tremellales,CNAG_07725,Rox1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_07778,Sui2,echinocandins,8.0,low,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_07873,Sur1,azoles,4.0,medium,0,False
+Cryptococcus neoformans H99,Tremellales,CNAG_07977,Mrr1,azoles,1.0,high,10,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00012,Erg10,echinocandins,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00079,Tac1,azoles,1.0,high,7,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00304,Mdr1,azoles,6.0,medium,0,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_00484,Gph1,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00537,Csg2,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00585,Mfs2,azoles,6.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_00635,Cdr1,azoles,4.0,medium,0,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_00995,Uxs1,flucytosine,2.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_01326,Csf1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_01428,Arg2,flucytosine,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_01563,Mrr1,azoles,1.0,high,10,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_01814,Tcb,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02027,Dcp2,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02172,Erg6,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02172,Erg6,echinocandins,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02172,Erg6,flucytosine,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02320,Ase1,azoles,7.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02573,Fcy1,flucytosine,1.0,high,2,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02645,Erg4,azoles,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02645,Erg4,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02760,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02761,Hypothetical protein,azoles,7.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02775,Erg25,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02842,Ben1,azoles,6.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02850,Cyp51,azoles,1.0,high,42,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_02850,Cyp51,echinocandins,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_02850,Cyp51,flucytosine,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03278,Fks,azoles,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03278,Fks,echinocandins,1.0,high,13,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_03756,Erg2,azoles,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03756,Erg2,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03864,Mrpl11,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03876,Cbk1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_03987,Rox1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04051,Sui2,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04144,Hym1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04280,Ura6,flucytosine,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04312,Cdc6,echinocandins,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04508,Msh2,azoles,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04508,Msh2,echinocandins,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04508,Msh2,flucytosine,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04583,Ran1,flucytosine,2.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04595,Erg13,azoles,6.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04634,Bck1,flucytosine,2.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_04767,Atp1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05012,Sit4,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05063,Tao3,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05064,Ncp1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05064,Ncp1,echinocandins,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05064,Ncp1,flucytosine,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05201,Erg3,azoles,1.0,high,2,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05201,Erg3,echinocandins,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05362,Cox10,azoles,1.0,high,1,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_05423,Erg12,echinocandins,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05612,Dpb2,flucytosine,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05632,HapE,azoles,1.0,high,2,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_05661,Erg3,azoles,1.0,high,2,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05661,Erg3,echinocandins,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05917,Cyp51,azoles,1.0,high,42,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_05917,Cyp51,echinocandins,1.0,high,1,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_05917,Cyp51,flucytosine,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_06319,Cdr1,azoles,4.0,medium,0,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_06908,Tac1,azoles,1.0,high,7,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_06980,Sur1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07226,Mfs1,azoles,6.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07304,Upc2,azoles,1.0,high,6,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07404,Gfa1,flucytosine,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07585,Fcy2,flucytosine,1.0,high,2,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07609,Atp2,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_07864,Mdr3,azoles,6.0,medium,0,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_08351,Squalene epoxidase,azoles,7.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_08650,Squalene epoxidase,azoles,7.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_08846,Aif1,azoles,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_08846,Aif1,echinocandins,5.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_08993,Dhh1,azoles,4.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_09424,Mdr2,azoles,6.0,medium,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_09482,Fur1,flucytosine,1.0,high,1,True
+Aspergillus terreus NIH264,Eurotiales,ATEG_09520,Hmg1,azoles,1.0,high,6,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_09592,Dot6,echinocandins,8.0,low,0,False
+Aspergillus terreus NIH264,Eurotiales,ATEG_10358,Mrr1,azoles,1.0,high,10,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00020,Mfs1,azoles,6.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00036,Mrr1,azoles,1.0,high,10,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00120,Erg12,echinocandins,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00215,Cdr1,azoles,4.0,medium,0,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00391,Tcb,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00405,Cyp51,azoles,1.0,high,42,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00405,Cyp51,echinocandins,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00405,Cyp51,flucytosine,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00414,Hmg1,azoles,1.0,high,6,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00421,Fcy2,flucytosine,1.0,high,2,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00496,Dot6,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00823,Dpb2,flucytosine,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_00932,Mrr2,azoles,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_01891,Atp1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02044,Squalene epoxidase,azoles,7.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02103,Mdr2,azoles,6.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02188,Fur1,flucytosine,1.0,high,1,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02493,Msh2,azoles,5.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02493,Msh2,echinocandins,5.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02493,Msh2,flucytosine,5.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02620,Tac1,azoles,1.0,high,7,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02657,Fks,azoles,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_02657,Fks,echinocandins,1.0,high,13,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03107,Dhh1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03360,Mrpl11,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03364,Cbk1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03464,Rox1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03916,Hym1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_03969,Cox10,azoles,1.0,high,1,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_04309,Arg2,flucytosine,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_04961,Mdr3,azoles,6.0,medium,0,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05115,Ncp1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05115,Ncp1,echinocandins,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05115,Ncp1,flucytosine,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05119,Tao3,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05222,Sui2,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05244,Erg2,azoles,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05244,Erg2,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_05562,Gph1,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06102,Dcp2,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06165,Csf1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06242,Sit4,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06413,Aif1,azoles,5.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06413,Aif1,echinocandins,5.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06420,Mfs2,azoles,6.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06726,Erg13,azoles,6.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_06870,Ran1,flucytosine,2.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07378,Bck1,flucytosine,2.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07466,Upc2,azoles,1.0,high,6,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07546,Ase1,azoles,7.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07573,Ura6,flucytosine,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07595,Cdc6,echinocandins,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07766,Mdr1,azoles,6.0,medium,0,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07898,Erg4,azoles,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07898,Erg4,echinocandins,8.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_07982,Erg10,echinocandins,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08074,Sur1,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08314,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08316,Hypothetical protein,azoles,7.0,low,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08330,Fcy1,flucytosine,1.0,high,2,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08346,Erg25,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08417,Erg6,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08417,Erg6,echinocandins,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08417,Erg6,flucytosine,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08506,Mrr1,azoles,1.0,high,10,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08844,Atp2,azoles,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_08879,HapE,azoles,1.0,high,2,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09081,Cyp51,azoles,1.0,high,42,True
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09081,Cyp51,echinocandins,1.0,high,1,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09081,Cyp51,flucytosine,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09111,Gfa1,flucytosine,4.0,medium,0,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09147,Erg3,azoles,1.0,high,2,False
+Histoplasma capsulatum G186AR,Onygenales,HCBG_09147,Erg3,echinocandins,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00067,Upc2,azoles,1.0,high,6,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00123,Sui2,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00277,Erg12,echinocandins,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00329,Hym1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00665,Bck1,flucytosine,2.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00762,Ran1,flucytosine,2.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_00792,Erg13,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_01382,Dpb2,flucytosine,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_01745,Mdr2,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_01927,Fur1,flucytosine,1.0,high,1,True
+Microsporum canis CBS 113480,Onygenales,MCYG_01980,Cdr1,azoles,4.0,medium,0,True
+Microsporum canis CBS 113480,Onygenales,MCYG_02251,Arg2,flucytosine,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02365,Squalene epoxidase,azoles,7.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02601,Ben1,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02678,Cox10,azoles,1.0,high,1,True
+Microsporum canis CBS 113480,Onygenales,MCYG_02746,Erg6,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02746,Erg6,echinocandins,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02746,Erg6,flucytosine,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02805,Erg25,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02809,Fcy1,flucytosine,1.0,high,2,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02819,Hypothetical protein,azoles,7.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02821,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02849,Mfs2,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_02962,Sit4,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03244,Fks,azoles,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03244,Fks,echinocandins,1.0,high,13,True
+Microsporum canis CBS 113480,Onygenales,MCYG_03330,Tac1,azoles,1.0,high,7,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03439,Msh2,azoles,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03439,Msh2,echinocandins,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03439,Msh2,flucytosine,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03499,Csf1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03523,Mdr5,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03569,Uxs1,flucytosine,2.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03830,Ase1,azoles,7.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_03863,Upc2,azoles,1.0,high,6,False
+Microsporum canis CBS 113480,Onygenales,MCYG_04344,Fcy2,flucytosine,1.0,high,2,False
+Microsporum canis CBS 113480,Onygenales,MCYG_04527,Mrr2,azoles,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05106,Dcp2,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05253,Erg3,azoles,1.0,high,2,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05253,Erg3,echinocandins,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05272,HapE,azoles,1.0,high,2,True
+Microsporum canis CBS 113480,Onygenales,MCYG_05343,Erg4,azoles,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05343,Erg4,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05464,Sur1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05576,Erg2,azoles,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05576,Erg2,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05671,Hmg1,azoles,1.0,high,6,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05688,Tcb,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_05889,Dot6,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_06144,Erg12,echinocandins,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_06290,Mrpl11,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_06303,Cbk1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_06419,Rox1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_06816,Atp2,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07010,Cyp51,azoles,1.0,high,42,True
+Microsporum canis CBS 113480,Onygenales,MCYG_07010,Cyp51,echinocandins,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07010,Cyp51,flucytosine,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07060,Gph1,echinocandins,8.0,low,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07218,Mfs1,azoles,6.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07280,Gfa1,flucytosine,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07307,Cyp51,azoles,1.0,high,42,True
+Microsporum canis CBS 113480,Onygenales,MCYG_07307,Cyp51,echinocandins,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07307,Cyp51,flucytosine,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07320,Cdc6,echinocandins,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07347,Ura6,flucytosine,1.0,high,1,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07449,Mdr3,azoles,6.0,medium,0,True
+Microsporum canis CBS 113480,Onygenales,MCYG_07601,Atp1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07787,Erg10,echinocandins,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07871,Ncp1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07871,Ncp1,echinocandins,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07871,Ncp1,flucytosine,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_07872,Tao3,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_08227,Mdr1,azoles,6.0,medium,0,True
+Microsporum canis CBS 113480,Onygenales,MCYG_08395,Dhh1,azoles,4.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_08447,Aif1,azoles,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_08447,Aif1,echinocandins,5.0,medium,0,False
+Microsporum canis CBS 113480,Onygenales,MCYG_08565,Mrr1,azoles,1.0,high,10,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00207,Bck1,flucytosine,2.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00297,Erg12,echinocandins,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00315,Ran1,flucytosine,2.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00339,Erg13,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00385,Aif1,azoles,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00385,Aif1,echinocandins,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00414,Uxs1,flucytosine,2.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00559,Sui2,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00759,Hym1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00841,Tac1,azoles,1.0,high,7,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00930,Msh2,azoles,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00930,Msh2,echinocandins,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_00930,Msh2,flucytosine,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01127,Fks,azoles,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01127,Fks,echinocandins,1.0,high,13,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01403,Sit4,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01623,Mfs1,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01677,Gfa1,flucytosine,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01703,Cyp51,azoles,1.0,high,42,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01703,Cyp51,echinocandins,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01703,Cyp51,flucytosine,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01718,Cdc6,echinocandins,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01747,Ura6,flucytosine,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01788,Tao3,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01789,Ncp1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01789,Ncp1,echinocandins,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01789,Ncp1,flucytosine,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_01871,Erg10,echinocandins,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02032,Atp1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02186,Mdr3,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02508,Mdr1,azoles,6.0,medium,0,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02682,Dhh1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02979,Erg4,azoles,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02979,Erg4,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02984,Cyp51,azoles,1.0,high,42,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02984,Cyp51,echinocandins,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_02984,Cyp51,flucytosine,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_03875,Gph1,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_03900,Hap1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_03903,Csg2,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04145,Atp2,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04317,Fcy2,flucytosine,1.0,high,2,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04475,Fur1,flucytosine,1.0,high,1,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04659,Dpb2,flucytosine,1.0,high,1,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04927,Csf1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_04952,Mdr5,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05278,Ase1,azoles,7.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05312,Upc2,azoles,1.0,high,6,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05431,Erg6,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05431,Erg6,echinocandins,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05431,Erg6,flucytosine,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05496,Cox10,azoles,1.0,high,1,True
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05582,Ben1,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05717,Squalene epoxidase,azoles,7.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05935,Arg2,flucytosine,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_05978,Dcp2,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06222,Dot6,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06429,Erg3,azoles,1.0,high,2,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06429,Erg3,echinocandins,5.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06449,HapE,azoles,1.0,high,2,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06563,Rox1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06644,Sur1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06755,Erg2,azoles,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06755,Erg2,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_06871,Tcb,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_07302,Cbk1,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_07316,Mrpl11,echinocandins,8.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08336,Mfs2,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08545,Erg25,azoles,4.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08561,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08562,Hypothetical protein,azoles,7.0,low,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08613,Mdr2,azoles,6.0,medium,0,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_08626,Mrr1,azoles,1.0,high,10,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_12167,Fcy1,flucytosine,1.0,high,2,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_12462,Hmg1,azoles,1.0,high,6,False
+Trichophyton rubrum CBS 118892,Onygenales,TERG_12646,Upc2,azoles,1.0,high,6,False
+Candida albicans SC5314,Saccharomycetales,C1_00800C_A,Erg2,azoles,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_00800C_A,Erg2,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_02170C_A,Uxs1,flucytosine,2.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C1_02420C_A,Fks,azoles,1.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C1_02420C_A,Fks,echinocandins,1.0,high,13,True
+Candida albicans SC5314,Saccharomycetales,C1_03780C_A,Hmg1,azoles,1.0,high,6,False
+Candida albicans SC5314,Saccharomycetales,C1_04380W_A,Sit4,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_04420C_A,Ura6,flucytosine,1.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C1_04610W_A,Atp1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_04770C_A,Erg3,azoles,1.0,high,2,False
+Candida albicans SC5314,Saccharomycetales,C1_04770C_A,Erg3,echinocandins,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_05020C_A,Arg2,flucytosine,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_06960W_A,Sui2,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_07070C_A,Dhh1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_08460C_A,Upc2,azoles,1.0,high,6,False
+Candida albicans SC5314,Saccharomycetales,C1_08590C_A,Squalene epoxidase,azoles,7.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_09210C_A,Mfs1,azoles,6.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_09460W_A,Erg12,echinocandins,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_10380C_A,Cbk1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C1_10680C_A,Tcb,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C1_12220W_A,Cdc6,echinocandins,1.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C2_04240C_A,Hym1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C2_04310W_A,Erg10,echinocandins,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C2_08100W_A,Aif1,azoles,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C2_08100W_A,Aif1,echinocandins,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C2_09150W_A,Sur1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C2_09950W_A,Fcy2,flucytosine,1.0,high,2,False
+Candida albicans SC5314,Saccharomycetales,C3_00760W_A,Erg4,azoles,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C3_00760W_A,Erg4,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C3_01530C_A,Tao3,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C3_02150C_A,Erg6,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C3_02150C_A,Erg6,echinocandins,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C3_02150C_A,Erg6,flucytosine,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C3_02280C_A,Gfa1,flucytosine,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C3_05220W_A,Cdr1,azoles,4.0,medium,0,True
+Candida albicans SC5314,Saccharomycetales,C3_05920W_A,Mrr1,azoles,1.0,high,10,False
+Candida albicans SC5314,Saccharomycetales,C3_05960W_A,Ase1,azoles,7.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C3_07860C_A,Mrr2,azoles,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C4_00270W_A,Atp2,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_02620C_A,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C4_03180W_A,Ncp1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_03180W_A,Ncp1,echinocandins,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_03180W_A,Ncp1,flucytosine,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_04820C_A,Mrpl11,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C4_07120C_A,Msh2,azoles,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_07120C_A,Msh2,echinocandins,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C4_07120C_A,Msh2,flucytosine,5.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C5_00330C_A,Csf1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C5_00660C_A,Cyp51,azoles,1.0,high,42,True
+Candida albicans SC5314,Saccharomycetales,C5_00660C_A,Cyp51,echinocandins,1.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C5_00660C_A,Cyp51,flucytosine,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C5_00940C_A,HapE,azoles,1.0,high,2,False
+Candida albicans SC5314,Saccharomycetales,C5_01840C_A,Tac1,azoles,1.0,high,7,False
+Candida albicans SC5314,Saccharomycetales,C5_02040W_A,Cox10,azoles,1.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,C5_03390C_A,Fur1,flucytosine,1.0,high,1,True
+Candida albicans SC5314,Saccharomycetales,C6_00620W_A,Fcy1,flucytosine,1.0,high,2,False
+Candida albicans SC5314,Saccharomycetales,C6_03170C_A,Ben1,azoles,6.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C6_04620C_A,Mfs2,azoles,6.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,C7_00930W_A,Gph1,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,C7_02990W_A,Bck1,flucytosine,2.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,CR_01580C_A,Dot6,echinocandins,8.0,low,0,False
+Candida albicans SC5314,Saccharomycetales,CR_02150W_A,Mdr2,azoles,6.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,CR_02210W_A,Ran1,flucytosine,2.0,high,1,False
+Candida albicans SC5314,Saccharomycetales,CR_02370W_A,Erg25,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,CR_02640W_A,Rox1,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,CR_08120C_A,Dcp2,azoles,4.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,CR_09160C_A,Erg13,azoles,6.0,medium,0,False
+Candida albicans SC5314,Saccharomycetales,CR_09900C_A,Dpb2,flucytosine,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_00313,Upc2,azoles,1.0,high,6,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01000,Cyp51,azoles,1.0,high,42,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_01000,Cyp51,echinocandins,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01000,Cyp51,flucytosine,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01030,Cdc6,echinocandins,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01188,Cbk1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01199,Gfa1,flucytosine,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01430,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01437,Hypothetical protein,azoles,7.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01464,Sit4,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01543,Csg2,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_01939,Arg2,flucytosine,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02355,Uxs1,flucytosine,2.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02502,Erg3,azoles,1.0,high,2,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02502,Erg3,echinocandins,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02538,Dot6,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02553,Ase1,azoles,7.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02608,HapE,azoles,1.0,high,2,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02695,Aif1,azoles,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02695,Aif1,echinocandins,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02783,Erg6,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02783,Erg6,echinocandins,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02783,Erg6,flucytosine,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_02865,Ben1,azoles,6.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_03551,Mrr2,azoles,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_03725,Mfs2,azoles,6.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_03803,Sur1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_03882,Mdr1,azoles,6.0,medium,0,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_04054,Ran1,flucytosine,2.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_04092,Cyp51,azoles,1.0,high,42,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_04092,Cyp51,echinocandins,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_04092,Cyp51,flucytosine,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_04312,Atp2,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_05151,Rox1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_05157,Mrr1,azoles,1.0,high,10,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_05411,Dcp2,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_05748,Mfs1,azoles,6.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_05912,Erg12,echinocandins,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06215,Squalene epoxidase,azoles,7.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06220,Sui2,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06326,Bck1,flucytosine,2.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06330,Msh2,azoles,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06330,Msh2,echinocandins,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06330,Msh2,flucytosine,5.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06771,Mdr2,azoles,6.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06810,Tac1,azoles,1.0,high,7,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_06885,Tcb,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07315,Erg2,azoles,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07315,Erg2,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07475,Fur1,flucytosine,1.0,high,1,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_07547,Cox10,azoles,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07858,Fcy2,flucytosine,1.0,high,2,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07946,Fks,azoles,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_07946,Fks,echinocandins,1.0,high,13,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_08312,Cdr1,azoles,4.0,medium,0,True
+Fusarium graminearum PH.1,Hypocreales,FGSG_09197,Hmg1,azoles,1.0,high,6,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09266,Erg13,azoles,6.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09321,Erg10,echinocandins,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09575,Csf1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09613,Gph1,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09786,Ncp1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09786,Ncp1,echinocandins,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09786,Ncp1,flucytosine,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09787,Tao3,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09830,Erg25,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_09899,Dpb2,flucytosine,1.0,high,1,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10003,Erg4,azoles,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10003,Erg4,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10070,Hap1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10723,Hym1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10791,Dhh1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_10834,Fcy1,flucytosine,1.0,high,2,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_11364,Mrr1,azoles,1.0,high,10,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_11561,Upc2,azoles,1.0,high,6,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_11590,Fcy1,flucytosine,1.0,high,2,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_11596,Mrpl11,echinocandins,8.0,low,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_11894,Atp1,azoles,4.0,medium,0,False
+Fusarium graminearum PH.1,Hypocreales,FGSG_13064,Ura6,flucytosine,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00001,Csf1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00004,Tao3,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00209,Cdc6,echinocandins,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00309,Ncp1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00309,Ncp1,echinocandins,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00309,Ncp1,flucytosine,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00481,Squalene epoxidase,azoles,7.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00745,Sui2,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00751,Erg3,azoles,1.0,high,2,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00751,Erg3,echinocandins,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_00827,Erg25,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01456,Ben1,azoles,6.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01488,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01559,Cox10,azoles,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01565,Fcy2,flucytosine,1.0,high,2,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01656,Csg2,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01735,Hym1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_01984,Hypothetical protein,azoles,7.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02008,Fcy1,flucytosine,1.0,high,2,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02187,Cdr1,azoles,4.0,medium,0,True
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02275,Hap1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02281,Gph1,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02378,Ase1,azoles,7.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02401,Gfa1,flucytosine,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02514,Mfs2,azoles,6.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02861,HapE,azoles,1.0,high,2,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_02968,Mrpl11,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_03567,Hmg1,azoles,1.0,high,6,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_03641,Atp2,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04029,Fks,azoles,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04029,Fks,echinocandins,1.0,high,13,True
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04054,Dcp2,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04122,Ran1,flucytosine,2.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04243,Sit4,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04611,Mrr2,azoles,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04750,Cbk1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04816,Erg13,azoles,6.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04933,Uxs1,flucytosine,2.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04987,Erg6,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04987,Erg6,echinocandins,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04987,Erg6,flucytosine,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_04990,Sur1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05112,Ura6,flucytosine,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05490,Mdr1,azoles,6.0,medium,0,True
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05546,Tac1,azoles,1.0,high,7,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05655,Atp1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05711,Mfs1,azoles,6.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05730,Dhh1,azoles,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_05940,Erg12,echinocandins,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06084,Erg2,azoles,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06084,Erg2,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06322,Bck1,flucytosine,2.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06349,Tcb,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06389,Mdr2,azoles,6.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06407,Pdr1,azoles,1.0,high,10,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06407,Pdr1,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06556,Dpb2,flucytosine,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06559,Msh2,azoles,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06559,Msh2,echinocandins,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06559,Msh2,flucytosine,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06703,Arg2,flucytosine,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06805,Upc2,azoles,1.0,high,6,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06905,Erg4,azoles,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_06905,Erg4,echinocandins,8.0,low,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_07034,Erg12,echinocandins,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_07203,Erg10,echinocandins,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_07698,Fur1,flucytosine,1.0,high,1,True
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08076,Mrr1,azoles,1.0,high,10,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08369,Cyp51,azoles,1.0,high,42,True
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08369,Cyp51,echinocandins,1.0,high,1,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08369,Cyp51,flucytosine,4.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08987,Aif1,azoles,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_08987,Aif1,echinocandins,5.0,medium,0,False
+Sporothrix brasiliensis 5110,Ophiostomatales,SPBR_09078,Rox1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00164,Msh2,azoles,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00164,Msh2,echinocandins,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00164,Msh2,flucytosine,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00292,Erg6,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00292,Erg6,echinocandins,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00292,Erg6,flucytosine,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00498,Dhh1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00699,Bck1,flucytosine,2.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00705,Fks,azoles,1.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00705,Fks,echinocandins,1.0,high,13,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_00779,Mdr1,azoles,6.0,medium,0,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01089,Mrr1,azoles,1.0,high,10,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01189,Fcy1,flucytosine,1.0,high,2,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01362,Cdr1,azoles,4.0,medium,0,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01646,Mrr1,azoles,1.0,high,10,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01736,Sui2,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01849,Gph1,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01876,Csf1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01892,Rox1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_01998,Cox10,azoles,1.0,high,1,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02085,Erg12,echinocandins,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02094,Ura6,flucytosine,1.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02322,Mfs1,azoles,6.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02323,Cyp51,azoles,1.0,high,42,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02323,Cyp51,echinocandins,1.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02323,Cyp51,flucytosine,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02466,Cdc6,echinocandins,1.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02552,Hym1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02564,Ran1,flucytosine,2.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02615,Upc2,azoles,1.0,high,6,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02793,Aif1,azoles,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02793,Aif1,echinocandins,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_02969,Gfa1,flucytosine,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_03514,Tcb,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_03557,Fcy2,flucytosine,1.0,high,2,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_03562,Hmg1,azoles,1.0,high,6,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_03876,Dot6,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_03964,Atp2,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_04290,Mfs2,azoles,6.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_04773,Ase1,azoles,7.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05013,Ncp1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05013,Ncp1,echinocandins,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05013,Ncp1,flucytosine,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05014,Tao3,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05023,Sit4,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05158,Dcp2,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05163,Erg13,azoles,6.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05418,Squalene epoxidase,azoles,7.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05519,HapE,azoles,1.0,high,2,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05542,Fur1,flucytosine,1.0,high,1,True
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05609,Sur1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05650,Erg3,azoles,1.0,high,2,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05650,Erg3,echinocandins,5.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05725,Ben1,azoles,6.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05946,Tac1,azoles,1.0,high,7,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_05985,Upc2,azoles,1.0,high,6,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06176,Mdr2,azoles,6.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06227,Erg10,echinocandins,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06301,Hap1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06387,Dpb2,flucytosine,1.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06781,Erg4,azoles,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_06781,Erg4,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07128,Atp1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07257,Erg25,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07312,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07371,Uxs1,flucytosine,2.0,high,1,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07538,Mrr2,azoles,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_07713,Arg2,flucytosine,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_08230,Mrpl11,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_08551,Cbk1,azoles,4.0,medium,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_08902,Pdr1,azoles,1.0,high,10,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_08902,Pdr1,echinocandins,8.0,low,0,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_09014,Pdr1,azoles,1.0,high,10,False
+Exophiala mesophila CBS 40295,Chaetothyriales,PV10_09014,Pdr1,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00230,Atp1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00264,Erg10,echinocandins,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00335,Ran1,flucytosine,2.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00473,Erg13,azoles,6.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00478,Dcp2,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_00596,Upc2,azoles,1.0,high,6,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01020,Bck1,flucytosine,2.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01031,Fks,azoles,1.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01031,Fks,echinocandins,1.0,high,13,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01137,Erg6,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01137,Erg6,echinocandins,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01137,Erg6,flucytosine,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01263,Dhh1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01538,Cdr1,azoles,4.0,medium,0,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01604,Msh2,azoles,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01604,Msh2,echinocandins,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01604,Msh2,flucytosine,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01888,Tao3,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01889,Ncp1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01889,Ncp1,echinocandins,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01889,Ncp1,flucytosine,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_01984,Mdr1,azoles,6.0,medium,0,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_02023,Ben1,azoles,6.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_02470,Tcb,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_02790,Sit4,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_02800,Ase1,azoles,7.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_02995,Hap1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_03566,Erg25,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_03719,Arg2,flucytosine,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_04178,Gph1,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_04470,Hym1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_04853,Atp2,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_05016,Mrr2,azoles,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_05100,Mfs2,azoles,6.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06048,Upc2,azoles,1.0,high,6,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06081,Squalene epoxidase,azoles,7.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06101,Erg3,azoles,1.0,high,2,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06101,Erg3,echinocandins,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06203,HapE,azoles,1.0,high,2,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06214,Tac1,azoles,1.0,high,7,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06611,Cyp51,azoles,1.0,high,42,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06611,Cyp51,echinocandins,1.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06611,Cyp51,flucytosine,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06612,Mfs1,azoles,6.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06686,Ura6,flucytosine,1.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_06693,Erg12,echinocandins,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_07004,Sui2,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_07732,Dpb2,flucytosine,1.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_07792,Aif1,azoles,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_07792,Aif1,echinocandins,5.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08146,Csf1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08249,Cdc6,echinocandins,1.0,high,1,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08373,Cox10,azoles,1.0,high,1,True
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08718,Mrpl11,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08787,Putative fggy-family carbohydrate kinase,azoles,7.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_08796,Fcy1,flucytosine,1.0,high,2,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_09337,Mdr2,azoles,6.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_09359,Erg2,azoles,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_09359,Erg2,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_09751,Cbk1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_10092,Erg4,azoles,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_10092,Erg4,echinocandins,8.0,low,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_10267,Mrr1,azoles,1.0,high,10,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_10423,Gfa1,flucytosine,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_10566,Sur1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_11763,Rox1,azoles,4.0,medium,0,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_12211,Fcy2,flucytosine,1.0,high,2,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_12217,Hmg1,azoles,1.0,high,6,False
+Fonsecaea multimorphosa CBS 102226,Chaetothyriales,Z520_12305,Fur1,flucytosine,1.0,high,1,True

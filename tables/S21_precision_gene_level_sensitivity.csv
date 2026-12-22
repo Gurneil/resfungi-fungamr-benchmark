@@ -1,0 +1,19 @@
+metric,group,genes,supported,precision,ci_low,ci_high,high,medium,low,none
+strict,ALL,187,103.0,0.551,0.479,0.62,70.0,33.0,0.0,84.0
+strict,Chaetothyriales,30,14.0,0.467,0.302,0.639,10.0,4.0,0.0,16.0
+strict,Eurotiales,43,17.0,0.395,0.264,0.544,11.0,6.0,0.0,26.0
+strict,Hypocreales,18,6.0,0.333,0.163,0.563,4.0,2.0,0.0,12.0
+strict,Onygenales,44,38.0,0.864,0.733,0.936,26.0,12.0,0.0,6.0
+strict,Ophiostomatales,16,11.0,0.688,0.444,0.858,7.0,4.0,0.0,5.0
+strict,Saccharomycetales,20,9.0,0.45,0.258,0.658,6.0,3.0,0.0,11.0
+strict,Tremellales,16,8.0,0.5,0.28,0.72,6.0,2.0,0.0,8.0
+strict,"chi-square p, order (gene level)",187,,9e-05,,,,,,
+copy-aware,ALL,187,106.0,0.567,0.495,0.636,73.0,33.0,0.0,81.0
+copy-aware,Chaetothyriales,30,14.0,0.467,0.302,0.639,10.0,4.0,0.0,16.0
+copy-aware,Eurotiales,43,18.0,0.419,0.284,0.567,12.0,6.0,0.0,25.0
+copy-aware,Hypocreales,18,6.0,0.333,0.163,0.563,4.0,2.0,0.0,12.0
+copy-aware,Onygenales,44,40.0,0.909,0.788,0.964,28.0,12.0,0.0,4.0
+copy-aware,Ophiostomatales,16,11.0,0.688,0.444,0.858,7.0,4.0,0.0,5.0
+copy-aware,Saccharomycetales,20,9.0,0.45,0.258,0.658,6.0,3.0,0.0,11.0
+copy-aware,Tremellales,16,8.0,0.5,0.28,0.72,6.0,2.0,0.0,8.0
+copy-aware,"chi-square p, order (gene level)",187,,1e-05,,,,,,

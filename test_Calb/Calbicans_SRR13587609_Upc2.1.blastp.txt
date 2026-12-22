@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+Calbicans_SRR13587609_Upc2.1	Upc2	100.000	90.5899	0.0	645	712	645	0	1324	1	645	1	645

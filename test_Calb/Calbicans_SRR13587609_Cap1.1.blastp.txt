@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+Calbicans_SRR13587609_Cap1.1	Cap1	100.000	80.7615	0.0	403	499	403	0	822	1	403	1	403

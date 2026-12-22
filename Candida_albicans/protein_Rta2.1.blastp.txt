@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_711831.1	Rta2	100.000	100	0.0	453	453	453	0	935	1	453	1	453

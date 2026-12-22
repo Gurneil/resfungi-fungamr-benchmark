@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_753605.1	Sdh	100.000	100	0.0	299	299	299	0	622	1	299	1	299

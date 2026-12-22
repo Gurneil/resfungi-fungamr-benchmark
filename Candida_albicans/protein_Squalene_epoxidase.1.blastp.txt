@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_711894.1	Squalene_epoxidase	100.000	100	0.0	496	496	496	0	1022	1	496	1	496

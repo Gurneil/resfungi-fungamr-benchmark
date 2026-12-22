@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+PIS49684.1	Ncp1	99.558	100	0.0	679	679	679	0	1403	1	679	1	679

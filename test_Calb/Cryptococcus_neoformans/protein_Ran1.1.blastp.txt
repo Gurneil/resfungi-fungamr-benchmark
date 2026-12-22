@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_012050706.1	Ran1	97.674	100	0.0	430	429	430	1	875	1	430	1	429

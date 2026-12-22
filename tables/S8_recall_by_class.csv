@@ -1,0 +1,5 @@
+drug_class,truth_genes,retrieved,recall,ci_low,ci_high
+azoles,623,72,0.116,0.093,0.143
+echinocandins,268,15,0.056,0.034,0.09
+flucytosine,213,18,0.085,0.054,0.13
+ALL,1104,105,0.095,0.079,0.114

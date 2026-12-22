@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+PIS56902.1	Cyp51	100.000	100	0.0	524	524	524	0	1095	1	524	1	524

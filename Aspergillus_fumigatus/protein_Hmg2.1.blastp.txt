@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_077660086.1	Hmg2	99.153	99.1525	0.0	1053	1062	1062	9	2157	1	1053	1	1062

@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_011328187.1	Beta-tubulin	100.000	100	0.0	446	446	446	0	933	1	446	1	446

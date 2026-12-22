@@ -1,0 +1,5 @@
+tier,truth_genes,retrieved,recall,ci_low,ci_high
+high,335,72,0.215,0.174,0.262
+low,216,0,0.0,0.0,0.017
+medium,553,33,0.06,0.043,0.083
+ALL,1104,105,0.095,0.079,0.114

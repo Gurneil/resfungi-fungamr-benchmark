@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+Calbicans_SRR13587609_Cyp51.1	Cyp51	99.621	100	0.0	529	528	528	0	1096	1	528	1	528

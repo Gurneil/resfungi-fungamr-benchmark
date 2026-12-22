@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_711879.1	Upc2	100.000	100	0.0	712	712	712	0	1464	1	712	1	712

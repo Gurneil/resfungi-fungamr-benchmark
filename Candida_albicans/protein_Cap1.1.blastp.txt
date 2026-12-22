@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_721702.2	Cap1	100.000	100	0.0	499	499	499	0	1022	1	499	1	499

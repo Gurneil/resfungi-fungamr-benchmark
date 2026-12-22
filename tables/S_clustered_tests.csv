@@ -1,0 +1,11 @@
+metric,test,statistic,p
+strict,"order (rows, chi-square statistic) - species-level permutation",28.52,0.0103
+strict,order | drug (sum of within-drug chi-squares) - species-level permutation,51.31,0.0003
+strict,"order, excluding azoles profile - species-level permutation",12.04,0.2572
+strict,"order, gene level (one row per gene), ordinary chi-square",28.1,9e-05
+strict,"precision difference, azoles profile minus other profiles - gene-cluster bootstrap",-0.442,95% CI -0.573 to -0.308
+copy-aware,"order (rows, chi-square statistic) - species-level permutation",29.65,0.0006
+copy-aware,order | drug (sum of within-drug chi-squares) - species-level permutation,56.32,0.0001
+copy-aware,"order, excluding azoles profile - species-level permutation",9.95,0.0043
+copy-aware,"order, gene level (one row per gene), ordinary chi-square",32.41,1e-05
+copy-aware,"precision difference, azoles profile minus other profiles - gene-cluster bootstrap",-0.412,95% CI -0.530 to -0.292

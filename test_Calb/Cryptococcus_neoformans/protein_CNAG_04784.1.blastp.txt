@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_012051958.1	CNAG_04784	100.000	100	0.0	512	512	512	0	1043	1	512	1	512

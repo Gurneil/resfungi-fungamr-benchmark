@@ -1,0 +1,10 @@
+Protein	FungAMR_mutations	New_mutations
+Cyp51	2	0
+Erg3	0	0
+Fur1	0	0
+Mrr1	0	0
+Mrr2	0	0
+Rta2	0	0
+Squalene_epoxidase	0	0
+Tac1	0	0
+Upc2	0	0

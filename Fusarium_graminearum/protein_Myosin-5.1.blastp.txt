@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_011317208.1	Myosin-5	100.000	100	0.0	1214	1214	1214	0	2514	1	1214	1	1214

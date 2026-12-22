@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_713577.1	Erg3	100.000	100	0.0	386	386	386	0	797	1	386	1	386

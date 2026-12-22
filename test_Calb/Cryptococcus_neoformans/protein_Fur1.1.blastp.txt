@@ -1,0 +1,2 @@
+Query	Reference	perc_identity	perc_coverage	evalue	query_length	subject_length	length_alignment	gaps	bitscore	qstart	qend	sstart	send
+XP_012050086.1	Fur1	100.000	100	8.44e-176	230	230	230	0	469	1	230	1	230
