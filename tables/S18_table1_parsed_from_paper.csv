@@ -71,38 +71,38 @@ Aspergillus fumigatus AF293,itraconazole,AFUA_4G06890,False,14-alpha sterol deme
 Aspergillus fumigatus AF293,micafungin,AFUA_6G12400,False,"1,3-beta-glucan synthase catalytic subunit FksP"
 Aspergillus fumigatus AF293,voriconazole,AFUA_7G03740,False,14-alpha sterol demethylase Cyp51B
 Aspergillus fumigatus AF293,voriconazole,AFUA_4G06890,False,14-alpha sterol demethylase Cyp51A
-Aspergillus terreus NIH264,flucytosine,ATEG_09482,False,uracil phosphoribosyltransferase
-Aspergillus terreus NIH264,azoles,ATEG_10369,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_09933,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_09091,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_08878,False,ABC transporter CDR4
-Aspergillus terreus NIH264,azoles,ATEG_07864,False,ABC transporter CDR4
-Aspergillus terreus NIH264,azoles,ATEG_07017,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_07138,False,ABC transporter CDR4
-Aspergillus terreus NIH264,azoles,ATEG_07321,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_06319,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_06504,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_05640,False,ABC transporter CDR4
-Aspergillus terreus NIH264,azoles,ATEG_05854,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_03243,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_01482,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_00063,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_00304,False,hypothetical protein
-Aspergillus terreus NIH264,azoles,ATEG_00635,False,multidrug resistance protein CDR1
-Aspergillus terreus NIH264,caspofungin,ATEG_05362,False,conserved hypothetical protein
-Aspergillus terreus NIH264,caspofungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
-Aspergillus terreus NIH264,fluconazole,ATEG_10302,False,cytochrome P450 51
-Aspergillus terreus NIH264,fluconazole,ATEG_05917,False,cytochrome P450 51
-Aspergillus terreus NIH264,fluconazole,ATEG_02850,False,cytochrome P450 51
-Aspergillus terreus NIH264,itraconazole,ATEG_10302,False,cytochrome P450 51
-Aspergillus terreus NIH264,itraconazole,ATEG_08156,False,conserved hypothetical protein
-Aspergillus terreus NIH264,itraconazole,ATEG_05632,False,nuclear transcription factor Y subunit C-2
-Aspergillus terreus NIH264,itraconazole,ATEG_05917,False,cytochrome P450 51
-Aspergillus terreus NIH264,itraconazole,ATEG_02850,False,cytochrome P450 51
-Aspergillus terreus NIH264,micafungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
-Aspergillus terreus NIH264,voriconazole,ATEG_10302,False,cytochrome P450 51
-Aspergillus terreus NIH264,voriconazole,ATEG_05917,False,cytochrome P450 51
-Aspergillus terreus NIH264,voriconazole,ATEG_02850,False,cytochrome P450 51
+Aspergillus terreus NIH2624,flucytosine,ATEG_09482,False,uracil phosphoribosyltransferase
+Aspergillus terreus NIH2624,azoles,ATEG_10369,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_09933,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_09091,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_08878,False,ABC transporter CDR4
+Aspergillus terreus NIH2624,azoles,ATEG_07864,False,ABC transporter CDR4
+Aspergillus terreus NIH2624,azoles,ATEG_07017,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_07138,False,ABC transporter CDR4
+Aspergillus terreus NIH2624,azoles,ATEG_07321,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_06319,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_06504,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_05640,False,ABC transporter CDR4
+Aspergillus terreus NIH2624,azoles,ATEG_05854,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_03243,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_01482,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_00063,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_00304,False,hypothetical protein
+Aspergillus terreus NIH2624,azoles,ATEG_00635,False,multidrug resistance protein CDR1
+Aspergillus terreus NIH2624,caspofungin,ATEG_05362,False,conserved hypothetical protein
+Aspergillus terreus NIH2624,caspofungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
+Aspergillus terreus NIH2624,fluconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH2624,fluconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH2624,fluconazole,ATEG_02850,False,cytochrome P450 51
+Aspergillus terreus NIH2624,itraconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH2624,itraconazole,ATEG_08156,False,conserved hypothetical protein
+Aspergillus terreus NIH2624,itraconazole,ATEG_05632,False,nuclear transcription factor Y subunit C-2
+Aspergillus terreus NIH2624,itraconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH2624,itraconazole,ATEG_02850,False,cytochrome P450 51
+Aspergillus terreus NIH2624,micafungin,ATEG_03278,False,"1,3-beta-glucan synthase component GLS2"
+Aspergillus terreus NIH2624,voriconazole,ATEG_10302,False,cytochrome P450 51
+Aspergillus terreus NIH2624,voriconazole,ATEG_05917,False,cytochrome P450 51
+Aspergillus terreus NIH2624,voriconazole,ATEG_02850,False,cytochrome P450 51
 Sporothrix brasiliensis 5110,flucytosine,SPBR_07698,False,uracil phosphoribosyltransferase
 Sporothrix brasiliensis 5110,azoles,SPBR_06357,False,ABC drug exporter AtrF
 Sporothrix brasiliensis 5110,azoles,SPBR_02187,False,ABC transporter CDR4
@@ -195,31 +195,31 @@ Microsporum canis CBS 113480,itraconazole,MCYG_07307,False,cytochrome P450 51
 Microsporum canis CBS 113480,micafungin,MCYG_03244,False,"1,3-beta-glucan synthase component GLS2"
 Microsporum canis CBS 113480,voriconazole,MCYG_07010,False,cytochrome P450 51
 Microsporum canis CBS 113480,voriconazole,MCYG_07307,False,cytochrome P450 51
-Fusarium graminearum PH.1,flucytosine,FGSG_07475,False,uracil phosphoribosyltransferase
-Fusarium graminearum PH.1,azoles,FGSG_04580,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_03882,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_03735,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_02870,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_02847,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_07383,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_08830,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_08312,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_08309,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_09329,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_10577,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_11272,False,hypothetical protein
-Fusarium graminearum PH.1,azoles,FGSG_11240,False,hypothetical protein
-Fusarium graminearum PH.1,caspofungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
-Fusarium graminearum PH.1,fluconazole,FGSG_01000,False,cytochrome P450 51
-Fusarium graminearum PH.1,fluconazole,FGSG_04092,False,cytochrome P450 51
-Fusarium graminearum PH.1,fluconazole,FGSG_11024,False,cytochrome P450 51
-Fusarium graminearum PH.1,itraconazole,FGSG_01000,False,cytochrome P450 51
-Fusarium graminearum PH.1,itraconazole,FGSG_04092,False,cytochrome P450 51
-Fusarium graminearum PH.1,itraconazole,FGSG_11024,False,cytochrome P450 51
-Fusarium graminearum PH.1,micafungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
-Fusarium graminearum PH.1,voriconazole,FGSG_01000,False,cytochrome P450 51
-Fusarium graminearum PH.1,voriconazole,FGSG_04092,False,cytochrome P450 51
-Fusarium graminearum PH.1,voriconazole,FGSG_11024,False,cytochrome P450 51
+Fusarium graminearum PH-1,flucytosine,FGSG_07475,False,uracil phosphoribosyltransferase
+Fusarium graminearum PH-1,azoles,FGSG_04580,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_03882,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_03735,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_02870,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_02847,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_07383,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_08830,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_08312,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_08309,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_09329,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_10577,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_11272,False,hypothetical protein
+Fusarium graminearum PH-1,azoles,FGSG_11240,False,hypothetical protein
+Fusarium graminearum PH-1,caspofungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
+Fusarium graminearum PH-1,fluconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH-1,fluconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH-1,fluconazole,FGSG_11024,False,cytochrome P450 51
+Fusarium graminearum PH-1,itraconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH-1,itraconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH-1,itraconazole,FGSG_11024,False,cytochrome P450 51
+Fusarium graminearum PH-1,micafungin,FGSG_07946,False,"1,3-beta-glucan synthase component GLS2"
+Fusarium graminearum PH-1,voriconazole,FGSG_01000,False,cytochrome P450 51
+Fusarium graminearum PH-1,voriconazole,FGSG_04092,False,cytochrome P450 51
+Fusarium graminearum PH-1,voriconazole,FGSG_11024,False,cytochrome P450 51
 Exophiala mesophila CBS 40295,flucytosine,PV10_05542,False,uracil phosphoribosyltransferase
 Exophiala mesophila CBS 40295,azoles,PV10_09203,False,hypothetical protein
 Exophiala mesophila CBS 40295,azoles,PV10_08426,False,hypothetical protein
