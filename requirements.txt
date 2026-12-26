@@ -1,0 +1,14 @@
+# Python 3.10 or newer (re-checked under 3.13).
+# pyhmmer 0.12.3 is the version reported in the paper.
+pyhmmer==0.12.3
+# The next three were installed and imported cleanly with these versions; the tree scripts (trees.py,
+# lineage_rescore.py) were not re-run for this file. If you still have the original environment, replace
+# these with its versions (pip freeze).
+pyfamsa==0.7.1
+parasail==1.3.4
+biopython==1.89
+# These four reproduced S_clustered_*.csv and the profile, heatmap and threshold figures exactly.
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2

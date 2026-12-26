@@ -9,6 +9,24 @@
   (Ensembl), A. fumigatus GCF_000002655.1 (taxonomy page). All Table 1 gene IDs matched.
 - S. cerevisiae S288C proteome (SGD), used only for named reference proteins and tree anchors
 
+## Setup
+Install the packages with `pip install -r requirements.txt`. The scripts read and write inside a working directory, by default `work/` next to `scripts/`; set the environment variable `RESFUNGI_WORK` to use another location. Expected layout (inputs are listed under Inputs):
+
+```
+work/
+  resfungi/ResFungi.hmm
+  fungamr_repo/FungAMR_070425.tsv, drugs_class.csv     github.com/Landrylab/FungAMR
+  fungamr/db-v0.6.0/<species>/<gene>.faa               ChroQueTas reference proteins (extract FungAMR_db/db-v20250811.tgz from ChroQueTas)
+  dl/proteomes/<accession>/protein.faa                 one folder per accession listed in scripts/reproduce.py
+  dl/proteomes/<accession>/protein_to_locus.tsv        protein ID <tab> locus tag, built from each genome's GFF
+  dl/sgd/sgd_sandbox/orf_trans_all.fasta               S. cerevisiae S288C proteome (SGD)
+  chroquetas_real/results/                             raw ChroQueTas output
+  run/                                                 intermediate files written by the scripts
+  deliver/figures/                                     figure output
+```
+
+Run the scripts in the order below; paths are resolved relative to the scripts, so they can be started from any directory. `clustered_stats.py` and `redo_figures.py` take file and folder arguments and run from `tables/` alone. `analyze.py`, `scan.py` and `xref.py` are exploratory scripts outside the pipeline and use paths relative to the working directory.
+
 ## Pipeline (scripts/, run in this order)
 1. reproduce.py: hmmscan-equivalent search (pyhmmer 0.12.3 / HMMER 3.4); keep sequence score >=100 AND
    best-domain score >=50. Reproduces all 261 Table 1 rows (187 genes) + 1 extra row (ATEG_05362, itraconazole).
@@ -20,7 +38,7 @@
    evidence ("copy-aware"); CIHG_05826 treated as a split fragment of CIHG_05825.
 5. stats2.py: Wilson 95% CIs; chi-square and drug/order-stratified permutation tests (10,000); Holm correction.
 6. sweep.py: precision across thresholds. recall.py, recall_score.py: FungAMR genes located in the
-   proteomes by RBH (70 of 105 in-scope families have reference sequences) and ResFungi recall.
+   proteomes by RBH (70 of 95 in-scope families have reference sequences) and ResFungi recall.
 7. chroquetas_py.py: Python reimplementation of ChroQueTas proteome mode (identity >90%, coverage >75%).
 8. figures.py: Fig1-6, FigS1-S2 (PNG 300 dpi + PDF). redo_figures.py then regenerates the profile precision plot, the species-by-profile heatmap and the threshold plot (labels corrected; threshold point at 100/50 uses the paper's 261 rows) from tables S1, S3, S6, S7.
 9. clustered_stats.py: gene- and species-clustered bootstrap CIs and cluster-aware permutation tests (10,000 resamples, seed 20261219). Run as: python clustered_stats.py tables/S1_261_rows_scored.csv tables/
@@ -33,6 +51,8 @@ S_clustered_tests.csv and S_clustered_precision_CIs.csv: clustered sensitivity a
 
 ## Sensitivity notes
 - Including agricultural azoles in the azole class changes no row.
+- Strain labels use NIH2624 (*A. terreus*) and PH-1 (*F. graminearum*) in all tables; the ResFungi Table 1 prints "NIH264".
+- S6 at the 100/50 cut-off has 262 rows (the extra ATEG_05362 itraconazole hit; 161 supported, precision 0.615); the paper and Fig. 4 use the 261 rows of Table 1 (precision 0.613).
 - Unit of analysis: gene-drug row as in Table 1; gene-level results are in S1 (group by species+gene_id).
 
 ## Real ChroQueTas run (added)
