@@ -1,11 +1,12 @@
 """Steps 2-3: score every reproduced ResFungi row against FungAMR and stratify by drug and order."""
+import os
 import re, sys, pickle
 import pandas as pd
-sys.path.insert(0, '/home/claude/work/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import xref2 as X
 from reproduce import SPECIES, PROFILE_TO_DRUG
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 F, MASKS, tier = X.F, X.MASKS, X.tier
 
 # annotation keyword -> FungAMR family (ortho_homolog), checked in order

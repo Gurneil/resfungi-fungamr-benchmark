@@ -2,12 +2,13 @@
 Truth set for a drug class = located genes whose FungAMR family has a positive single-gene entry for a drug
 of that class (azoles: any azole; echinocandins: caspofungin/micafungin; flucytosine: 5-FC).
 Retrieved = ResFungi reports the gene under any profile of that class at the given thresholds."""
+import os
 import sys, numpy as np, pandas as pd
-sys.path.insert(0, '/home/claude/work/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import xref2 as X
 from stats2 import wilson
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 F = X.F; single = F.fams.map(len) == 1
 d = F.drug.astype(str).str.lower(); c = F['class'].astype(str).str.lower()
 CLASS_MASK = {'azoles': c.isin(X.AZOLE_CLASSES),

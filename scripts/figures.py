@@ -1,5 +1,6 @@
 """Gap 7: manuscript figures (PNG 300 dpi + PDF). Palette: validated slots 1-3 (blue, orange, aqua),
 plus a single-hue blue ramp for the heatmap. Marker shape doubles colour for identity."""
+import os
 import numpy as np, pandas as pd
 import matplotlib
 matplotlib.use('Agg')
@@ -7,7 +8,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from Bio import Phylo
 
-W = '/home/claude/work'; O = f'{W}/deliver/figures'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work'))); O = f'{W}/deliver/figures'
 import os; os.makedirs(O, exist_ok=True)
 BLUE, ORANGE, AQUA = '#257de0', '#f47230', '#00b894'
 INK, INK2, GRID = '#191919', '#666666', '#e6e6e6'

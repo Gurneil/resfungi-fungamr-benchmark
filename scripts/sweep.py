@@ -1,13 +1,14 @@
 """Step 4a: threshold sensitivity. Precision (RBH ortholog with FungAMR evidence for the exact drug)
 at each sequence/domain score cut-off, overall and per drug, plus the number of supported rows kept."""
+import os
 import sys
 import pandas as pd
-sys.path.insert(0, '/home/claude/work/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reproduce import SPECIES, PROFILE_TO_DRUG
 from score import evidence
 import xref2 as X
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 h = pd.read_csv(f'{W}/run/case15_hits_raw.csv')
 h[['accession', 'gene_id']] = h['query'].str.split('|', n=1, expand=True)
 h['species'] = h.accession.map(lambda a: SPECIES[a][0]); h['order'] = h.accession.map(lambda a: SPECIES[a][1])

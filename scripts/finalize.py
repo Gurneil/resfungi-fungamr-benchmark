@@ -1,6 +1,7 @@
 """Rebuild rows_scored_final.csv: independent recomputation of strict support (check) + Cyp51-paralog variant."""
+import os
 import numpy as np, pandas as pd
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 D = pd.read_csv(f'{W}/run/rows_scored.csv'); D = D[D.in_table1].copy()
 f = pd.read_csv(f'{W}/fungamr_repo/FungAMR_070425.tsv', sep='\t', low_memory=False)
 dc = pd.read_csv(f'{W}/fungamr_repo/drugs_class.csv', sep=';'); f = f.merge(dc[['drug', 'class']], on='drug', how='left')

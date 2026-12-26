@@ -1,8 +1,9 @@
 """Significance tests for Step 3 and gene-level overlap with ChroQueTas for Step 4."""
+import os
 import numpy as np, pandas as pd
 from scipy.stats import chi2_contingency
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 rng = np.random.default_rng(1)
 D = pd.read_csv(f'{W}/run/rows_scored.csv'); D = D[D.in_table1]
 D['match'] = D.ortho_exact_tier != 'none'
@@ -40,8 +41,8 @@ S = pd.read_csv(f'{W}/run/chroquetas_py_summary.csv')
 cq = S.dropna(subset=['located']).assign(locus=lambda x: x.located.str.split(';')).explode('locus')
 acc2sp = {'GCF_000182965.3': 'Candida albicans SC5314', 'GCA_002759435.2': 'Candida auris B8441',
           'GCF_000149245.1': 'Cryptococcus neoformans H99', 'GCF_000002655.1': 'Aspergillus fumigatus AF293',
-          'GCF_000149615.1': 'Aspergillus terreus NIH264', 'GCF_000150115.1': 'Histoplasma capsulatum G186AR',
-          'GCF_000151425.1': 'Trichophyton rubrum CBS 118892', 'GCF_000240135.3': 'Fusarium graminearum PH.1'}
+          'GCF_000149615.1': 'Aspergillus terreus NIH2624', 'GCF_000150115.1': 'Histoplasma capsulatum G186AR',
+          'GCF_000151425.1': 'Trichophyton rubrum CBS 118892', 'GCF_000240135.3': 'Fusarium graminearum PH-1'}
 cq['species'] = cq.accession.map(acc2sp)
 rf = D[D.species.isin(acc2sp.values())].drop_duplicates(['species', 'gene_id'])
 cqset = set(zip(cq.species, cq.locus)); rfset = set(zip(rf.species, rf.gene_id))

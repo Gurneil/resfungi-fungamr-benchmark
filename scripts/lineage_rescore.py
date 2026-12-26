@@ -5,8 +5,9 @@ clade (FGSG_11024 + two Chaetothyriales copies) is scored both ways.
 FKS rows: FKS1/2-lineage genes keep Fks evidence; Candida GSL-type paralogs stay unsupported;
 CIHG_05826 is a split fragment of CIHG_05825 (adjacent loci, complementary halves) and inherits its status.
 """
+import os
 import pandas as pd, numpy as np
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 D = pd.read_csv(f'{W}/run/rows_scored_final.csv'); D = D[D.in_table1].copy()
 L = pd.read_csv(f'{W}/run/paralog_lineages.csv')
 f = pd.read_csv(f'{W}/fungamr_repo/FungAMR_070425.tsv', sep='\t', low_memory=False)

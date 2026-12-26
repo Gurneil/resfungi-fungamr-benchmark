@@ -12,13 +12,14 @@ A row (G, drug) is then scored against FungAMR entries of family X with a POSITI
   any drug / same drug class / exact drug, any species / same species.
 Confidence tier = best (lowest) positive score: high 1-2, medium 3-6, low 7-8.
 """
+import os
 import re, glob, os, sys
 import pandas as pd
 import pyhmmer
-sys.path.insert(0, '/home/claude/work/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reproduce import SPECIES, PROFILE_TO_DRUG
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 alpha = pyhmmer.easel.Alphabet.amino()
 
 # ---------------- FungAMR -----------------

@@ -9,12 +9,13 @@ Here: candidates from phmmer (E<=1e-10), identity/coverage from a Smith-Waterman
 BLOSUM62, open 11 / extend 1 = BLASTP defaults), position mapping from a semi-global alignment.
 BLAST/MAFFT/miniprot could not be installed in this environment.
 """
+import os
 import glob, os, sys
 import pandas as pd
 import parasail
 import pyhmmer
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 CQT_SPECIES = {  # case-study accession -> ChroQueTas species folder
     'GCF_000182965.3': 'Candida_albicans', 'GCA_002759435.2': 'Candidozyma_auris',
     'GCF_000149245.1': 'Cryptococcus_neoformans', 'GCF_000002655.1': 'Aspergillus_fumigatus',

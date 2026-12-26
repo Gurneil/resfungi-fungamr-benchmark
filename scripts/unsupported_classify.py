@@ -1,7 +1,8 @@
 """Family-level literature classification of the 101 rows unsupported under the strict rule.
 Classes are assigned per family (or per named gene), NOT verified gene by gene. Evidence: see deliver/unsupported_hits_family_check.md."""
+import os
 import pandas as pd
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 D = pd.read_csv(f'{W}/run/rows_scored_lineage.csv'); U = D[D.ortho_exact_tier == 'none'].copy()
 def cls(r):
     f, g = r.family, r.gene_id

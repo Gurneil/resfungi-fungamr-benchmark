@@ -4,14 +4,15 @@ are present in the 15 proteomes, and how many does ResFungi retrieve?
 A FungAMR gene of family X is 'located' in species S when protein P is the top phmmer hit of a family-X
 reference in S's proteome AND P's own best reference is family X (reciprocal best hit).
 """
+import os
 import os, sys, pickle
 import pandas as pd
 import pyhmmer
-sys.path.insert(0, '/home/claude/work/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import xref2 as X
 from reproduce import SPECIES, PROFILE_TO_DRUG
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 F = X.F
 DRUGS = list(PROFILE_TO_DRUG.values())
 single = F.fams.map(len) == 1
@@ -67,6 +68,8 @@ def locate(rev):
     return L
 
 if __name__ == '__main__':
+    print(len(fams), 'families with FungAMR evidence for a ResFungi drug and a reference sequence;',
+          len({f for f, _ in ev if not f.lower().startswith('chr')}), 'families with evidence (excluding chr*)')
     rev = run_reverse()
     L = locate(rev)
     print(len(L), 'FungAMR genes located;', L.family.nunique(), 'families')

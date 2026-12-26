@@ -7,6 +7,7 @@ FKS midpoint-rooted.
 Lineage of a gene = which anchor it groups with: the largest clade containing anchor X but none of
 the other anchors.
 """
+import os
 import sys, io, glob, os
 import pandas as pd
 import pyfamsa
@@ -17,12 +18,12 @@ from Bio.Seq import Seq
 from Bio.Phylo.TreeConstruction import DistanceCalculator, DistanceTreeConstructor
 from Bio.Phylo.Consensus import bootstrap_trees, get_support
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 SHORT = {'Candida albicans SC5314': 'Calb', 'Candida auris B8441': 'Caur', 'Cryptococcus neoformans H99': 'Cneo',
-         'Aspergillus fumigatus AF293': 'Afum', 'Aspergillus terreus NIH264': 'Ater', 'Sporothrix brasiliensis 5110': 'Sbra',
+         'Aspergillus fumigatus AF293': 'Afum', 'Aspergillus terreus NIH2624': 'Ater', 'Sporothrix brasiliensis 5110': 'Sbra',
          'Sporothrix schenckii ATCC58251': 'Ssch', 'Histoplasma capsulatum G186AR': 'Hcap', 'Coccidioides immitis H538.4': 'Cimm',
          'Paracoccidioides brasiliensis Pb03': 'Pbra', 'Trichophyton rubrum CBS 118892': 'Trub', 'Microsporum canis CBS 113480': 'Mcan',
-         'Fusarium graminearum PH.1': 'Fgra', 'Exophiala mesophila CBS 40295': 'Emes', 'Fonsecaea multimorphosa CBS 102226': 'Fmul'}
+         'Fusarium graminearum PH-1': 'Fgra', 'Exophiala mesophila CBS 40295': 'Emes', 'Fonsecaea multimorphosa CBS 102226': 'Fmul'}
 
 def load_fasta(path):
     seqs, name = {}, None

@@ -1,9 +1,10 @@
 """Gap 6: Wilson 95% CIs for every precision estimate; omnibus and post-hoc tests with Holm correction.
 Metrics: strict (RBH ortholog, exact drug) and lineage-aware (Cyp51A/B-specific evidence)."""
+import os
 import numpy as np, pandas as pd
 from scipy.stats import chi2_contingency, fisher_exact, norm
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 rng = np.random.default_rng(1)
 D = pd.read_csv(f'{W}/run/rows_scored_lineage.csv')
 METRICS = {'strict': 'ortho_exact_tier', 'lineage': 'lin_tier'}

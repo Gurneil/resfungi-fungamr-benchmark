@@ -3,17 +3,18 @@
 Proteins are renamed to their locus tags (from the GFF), and C. albicans tags are converted to the
 CGD style used in Table 1 (CAALFM_C503390CA -> C5_03390C_A).
 """
+import os
 import re, csv, glob, os
 import pandas as pd
 import pyhmmer
 
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 SPECIES = {  # accession: (Table 1 name, order)
     'GCF_000182965.3': ('Candida albicans SC5314', 'Saccharomycetales'),
     'GCA_002759435.2': ('Candida auris B8441', 'Saccharomycetales'),
     'GCF_000149245.1': ('Cryptococcus neoformans H99', 'Tremellales'),
     'GCF_000002655.1': ('Aspergillus fumigatus AF293', 'Eurotiales'),
-    'GCF_000149615.1': ('Aspergillus terreus NIH264', 'Eurotiales'),
+    'GCF_000149615.1': ('Aspergillus terreus NIH2624', 'Eurotiales'),
     'GCF_000820605.1': ('Sporothrix brasiliensis 5110', 'Ophiostomatales'),
     'GCA_000474925.1': ('Sporothrix schenckii ATCC58251', 'Ophiostomatales'),
     'GCF_000150115.1': ('Histoplasma capsulatum G186AR', 'Onygenales'),
@@ -21,7 +22,7 @@ SPECIES = {  # accession: (Table 1 name, order)
     'GCA_000150475.2': ('Paracoccidioides brasiliensis Pb03', 'Onygenales'),
     'GCF_000151425.1': ('Trichophyton rubrum CBS 118892', 'Onygenales'),
     'GCF_000151145.1': ('Microsporum canis CBS 113480', 'Onygenales'),
-    'GCF_000240135.3': ('Fusarium graminearum PH.1', 'Hypocreales'),
+    'GCF_000240135.3': ('Fusarium graminearum PH-1', 'Hypocreales'),
     'GCF_000836275.1': ('Exophiala mesophila CBS 40295', 'Chaetothyriales'),
     'GCF_000836435.1': ('Fonsecaea multimorphosa CBS 102226', 'Chaetothyriales'),
 }

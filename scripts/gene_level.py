@@ -1,8 +1,9 @@
 """Sensitivity analysis: unit of analysis = unique gene (species x gene_id) instead of gene-drug row.
 A gene is 'supported' if any of its rows is supported; its tier is its best tier across rows."""
+import os
 import numpy as np, pandas as pd
 from scipy.stats import chi2_contingency, norm
-W = '/home/claude/work'
+W = os.environ.get('RESFUNGI_WORK', os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'work')))
 D = pd.read_csv(f'{W}/run/rows_scored_lineage.csv')
 def wilson(k, n, z=norm.ppf(0.975)):
     p = k / n; d = 1 + z * z / n; c = (p + z * z / (2 * n)) / d; h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
